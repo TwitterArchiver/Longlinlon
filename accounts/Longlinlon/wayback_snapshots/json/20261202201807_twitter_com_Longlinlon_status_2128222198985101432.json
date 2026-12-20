@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2128222198985101432",
+    "created_at": "2026-12-02T20:18:07.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T21:18:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128222198985101432"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Ih84F/status/2…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/Ih84F/status/2128038379631861930",
+          "start": 32,
+          "url": "https://t.co/Mvm48Gs5ky"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128222198985101432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128038379631861930",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "很遗憾的告诉大家，东皇太一，西施，曜，马超要离开我们一段时间了 https://t.co/Mvm48Gs5ky"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 877,
+        "media_key": "3_2128038372547686400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhPoAAa8AAIPSI.jpg",
+        "width": 896
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2128222198985101432",
+        "created_at": "2026-12-02T20:18:07.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:18:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128222198985101432"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Ih84F/status/2…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/Ih84F/status/2128038379631861930",
+              "start": 32,
+              "url": "https://t.co/Mvm48Gs5ky"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128222198985101432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128038379631861930",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很遗憾的告诉大家，东皇太一，西施，曜，马超要离开我们一段时间了 https://t.co/Mvm48Gs5ky"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128038372547686400"
+          ]
+        },
+        "author_id": "1978032792383709184",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128038379631861930",
+        "created_at": "2026-12-02T08:07:41.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T09:07:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128038379631861930"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/30aMwvsJLd",
+              "end": 23,
+              "expanded_url": "https://x.com/Ih84F/status/2128038379631861930/photo/1",
+              "media_key": "3_2128038372547686400",
+              "start": 0,
+              "url": "https://t.co/30aMwvsJLd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128038379631861930",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2128038372547686400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1450,
+          "like_count": 15,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/30aMwvsJLd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2128222198985101432",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1893,
+          "following_count": 2490,
+          "like_count": 207215,
+          "listed_count": 7,
+          "media_count": 1422,
+          "tweet_count": 15291
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-14T09:39:22.000Z",
+        "description": "重要提醒：140斤非常大千万不要随地丢垃圾桶扔河里小区土里随便埋，属于违规腐烂会发臭滋生病菌招虫还可能会被处罚",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "clubjt.jp/brand-site/sev…",
+                "end": 23,
+                "expanded_url": "https://www.clubjt.jp/brand-site/sevenstars/?utm_source=chatgpt.com",
+                "start": 0,
+                "url": "https://t.co/3dNh7bzID5"
+              }
+            ]
+          }
+        },
+        "id": "1978032792383709184",
+        "is_identity_verified": false,
+        "location": "百家粉呀，主要属性是理智雷母猪黑粉～",
+        "most_recent_tweet_id": "2128192965197885782",
+        "name": "溺れる飛べない鳥は水羽が必要",
+        "pinned_tweet_id": "2127059782750355770",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978032792383709184/1796145398",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126737776121200641/Fny9nu_E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 946,
+          "following_count": 571,
+          "like_count": 50275,
+          "listed_count": 1,
+          "media_count": 355,
+          "tweet_count": 8300
+        },
+        "url": "https://t.co/3dNh7bzID5",
+        "username": "Ih84F",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

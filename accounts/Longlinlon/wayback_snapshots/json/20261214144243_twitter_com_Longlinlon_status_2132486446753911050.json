@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2132401538396205268",
+    "created_at": "2026-12-14T14:42:43.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T15:42:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132486446753911050"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1821836420539150336",
+          "start": 0,
+          "username": "xunjdy149608"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132486446753911050",
+    "in_reply_to_user_id": "1821836420539150336",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132486172161232960",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xunjdy149608 我也是。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2132401538396205268",
+        "created_at": "2026-12-14T14:42:43.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:42:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132486446753911050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1821836420539150336",
+              "start": 0,
+              "username": "xunjdy149608"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132486446753911050",
+        "in_reply_to_user_id": "1821836420539150336",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132486172161232960",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xunjdy149608 我也是。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1821836420539150336",
+        "conversation_id": "2132401538396205268",
+        "created_at": "2026-12-14T14:41:37.000Z",
+        "display_text_range": [
+          12,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:41:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132486172161232960"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1596416860752207872",
+              "start": 0,
+              "username": "Longlinlon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132486172161232960",
+        "in_reply_to_user_id": "1596416860752207872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132401538396205268",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Longlinlon 老娘一直想找其他人的然后就是那个找不到找不到气得我眼痛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132486446753911050",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130352731189809152/kzd7KPJj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1898,
+          "following_count": 2508,
+          "like_count": 207110,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15416
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-09T09:10:34.000Z",
+        "description": "喜欢看nsfw和分享一些乐乐",
+        "id": "1821836420539150336",
+        "is_identity_verified": false,
+        "location": "罗德岛",
+        "most_recent_tweet_id": "2132486172161232960",
+        "name": "才女",
+        "pinned_tweet_id": "1921905526339735991",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1821836420539150336/1797146444",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132012824083968000/5PttL08-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 165,
+          "like_count": 3674,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 321
+        },
+        "url": "",
+        "username": "xunjdy149608",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

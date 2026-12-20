@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2132972815947325698",
+    "created_at": "2026-12-15T22:55:22.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T23:55:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132972815947325698"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Cvhanyu/status…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/Cvhanyu/status/2132788858920337590",
+          "start": 9,
+          "url": "https://t.co/c3yBAIgtVw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132972815947325698",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132788858920337590",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这你倒是提醒我了 https://t.co/c3yBAIgtVw"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2132972815947325698",
+        "created_at": "2026-12-15T22:55:22.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T23:55:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132972815947325698"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Cvhanyu/status…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/Cvhanyu/status/2132788858920337590",
+              "start": 9,
+              "url": "https://t.co/c3yBAIgtVw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132972815947325698",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132788858920337590",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这你倒是提醒我了 https://t.co/c3yBAIgtVw"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2069817728915927040",
+        "conversation_id": "2132788858920337590",
+        "created_at": "2026-12-15T10:44:23.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:44:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132788858920337590"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132788858920337590",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 20132,
+          "like_count": 200,
+          "quote_count": 2,
+          "reply_count": 35,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "圣诞节你们p这个圣诞帽，情人节你们是不是得p一个避孕套？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132972815947325698",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1901,
+          "following_count": 2517,
+          "like_count": 207572,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15456
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-24T16:20:38.000Z",
+        "description": "找一个固定线下搭子感兴趣私信！！！",
+        "id": "2069817728915927040",
+        "is_identity_verified": false,
+        "location": "🚪198",
+        "most_recent_tweet_id": "2132861696746369111",
+        "name": "Cvhanyu",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070524287354810368/nIe-k8zB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77,
+          "following_count": 95,
+          "like_count": 92,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 43
+        },
+        "url": "",
+        "username": "Cvhanyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

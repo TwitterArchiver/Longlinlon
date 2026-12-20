@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2121723879412633775",
+    "created_at": "2026-11-14T21:56:07.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T22:56:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121723879412633775"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Crino_9/status…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/Crino_9/status/2121083751161647104",
+          "start": 8,
+          "url": "https://t.co/RD9WlEZ8L0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121723879412633775",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121083751161647104",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "公畜平均智商： https://t.co/RD9WlEZ8L0"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2121723879412633775",
+        "created_at": "2026-11-14T21:56:07.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T22:56:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121723879412633775"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Crino_9/status…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/Crino_9/status/2121083751161647104",
+              "start": 8,
+              "url": "https://t.co/RD9WlEZ8L0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121723879412633775",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121083751161647104",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "公畜平均智商： https://t.co/RD9WlEZ8L0"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3679210274",
+        "conversation_id": "2121000093323260385",
+        "created_at": "2026-11-13T03:32:28.000Z",
+        "display_text_range": [
+          15,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T04:32:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121083751161647104"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1857802986837172224",
+              "start": 0,
+              "username": "LingJiaXin233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121083751161647104",
+        "in_reply_to_user_id": "1857802986837172224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 19858,
+          "like_count": 84,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121000093323260385",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LingJiaXin233 苏秦你知道吧，当年考公失败，妻不下纴，嫂不为炊，父母不以为子。换成女的，还能安安心心考。男的你试试这个压力。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2121723879412633775",
+        "name": "露娜-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 2491,
+          "like_count": 206507,
+          "listed_count": 7,
+          "media_count": 1418,
+          "tweet_count": 15180
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-09-25T07:44:35.000Z",
+        "description": "",
+        "id": "3679210274",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121578459679822074",
+        "name": "Crino",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/706086738574217216/XkpBJbAs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67,
+          "following_count": 940,
+          "like_count": 467,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 1806
+        },
+        "url": "",
+        "username": "Crino_9",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-11-16T15:08:51.000Z",
+        "description": "name：Sonora//Apple lover//from China mainland//Gender Studies//“Stay hungry，stay thirsty”—Steve Jobs//she/her/they/them🏳️‍⚧️🍥🏳️‍🌈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sonora233.cn",
+                "end": 23,
+                "expanded_url": "http://sonora233.cn",
+                "start": 0,
+                "url": "https://t.co/ZNjGnQNCmQ"
+              }
+            ]
+          }
+        },
+        "id": "1857802986837172224",
+        "is_identity_verified": true,
+        "location": "everywhere",
+        "most_recent_tweet_id": "2121713416201236568",
+        "name": "凌嘉欣",
+        "pinned_tweet_id": "2120071138638492070",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1857802986837172224/1780658606",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1968775914713661440/O7ZDUmJl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12154,
+          "following_count": 477,
+          "like_count": 21363,
+          "listed_count": 25,
+          "media_count": 3597,
+          "tweet_count": 7512
+        },
+        "url": "https://t.co/ZNjGnQNCmQ",
+        "username": "LingJiaXin233",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

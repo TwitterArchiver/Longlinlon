@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2132820923489325281",
+    "created_at": "2026-12-15T12:51:48.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T13:51:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132820923489325281"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ZhouGua40257/s…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/ZhouGua40257/status/2132784827804066145",
+          "start": 14,
+          "url": "https://t.co/l3VMZz6ZUa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132820923489325281",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132784827804066145",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哈哈哈哈哈哈哈哈哈哈哈哈哈 https://t.co/l3VMZz6ZUa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 786,
+        "media_key": "3_2132784808602550272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkse8MawAALvyj.jpg",
+        "width": 786
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2132820923489325281",
+        "created_at": "2026-12-15T12:51:48.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T13:51:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132820923489325281"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ZhouGua40257/s…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/ZhouGua40257/status/2132784827804066145",
+              "start": 14,
+              "url": "https://t.co/l3VMZz6ZUa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132820923489325281",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132784827804066145",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哈哈哈哈哈哈哈哈哈哈哈哈哈 https://t.co/l3VMZz6ZUa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132784808602550272"
+          ]
+        },
+        "author_id": "1778071135076466688",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132489471950201231",
+        "created_at": "2026-12-15T10:28:22.000Z",
+        "display_text_range": [
+          23,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:28:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132784827804066145"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2752660220",
+              "start": 0,
+              "username": "love2365ly"
+            },
+            {
+              "end": 23,
+              "id": "1596416860752207872",
+              "start": 12,
+              "username": "Longlinlon"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8N4NXnrb9D",
+              "end": 47,
+              "expanded_url": "https://x.com/ZhouGua40257/status/2132784827804066145/photo/1",
+              "media_key": "3_2132784808602550272",
+              "start": 24,
+              "url": "https://t.co/8N4NXnrb9D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132784827804066145",
+        "in_reply_to_user_id": "2752660220",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2132784808602550272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 72,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132734955767701857",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@love2365ly @Longlinlon https://t.co/8N4NXnrb9D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132820923489325281",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1900,
+          "following_count": 2511,
+          "like_count": 207320,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15436
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-10T14:43:52.000Z",
+        "description": "",
+        "id": "1778071135076466688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132790904528503119",
+        "name": "瓜州里皮皮虾",
+        "pinned_tweet_id": "2103817486885888222",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1778071135076466688/1734260624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026131487452712960/juG3j0ii_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 97,
+          "following_count": 119,
+          "like_count": 188552,
+          "listed_count": 1,
+          "media_count": 683,
+          "tweet_count": 11770
+        },
+        "url": "",
+        "username": "ZhouGua40257",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-08-21T17:35:49.000Z",
+        "description": "",
+        "id": "2752660220",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2132771315614634218",
+        "name": "lieat",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2752660220/1669384834",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1462271054185857026/YZ0ThrjH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 197,
+          "like_count": 38403,
+          "listed_count": 0,
+          "media_count": 581,
+          "tweet_count": 760
+        },
+        "url": "",
+        "username": "love2365ly",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

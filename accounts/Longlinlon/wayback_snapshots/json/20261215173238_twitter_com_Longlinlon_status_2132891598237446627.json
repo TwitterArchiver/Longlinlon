@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2132891598237446627",
+    "created_at": "2026-12-15T17:32:38.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T18:32:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132891598237446627"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ThrumboABBBAA/…",
+          "end": 85,
+          "expanded_url": "https://twitter.com/ThrumboABBBAA/status/2132792842707935314",
+          "start": 62,
+          "url": "https://t.co/tGOz87vY9U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132891598237446627",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132792842707935314",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "比你早出生十几年二十几年的人骑在你头上压迫你，然后你不去怪罪他们去怪罪你周围的普通同龄人（他们绝大多数甚至不是前者的孩子） https://t.co/tGOz87vY9U"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2132891598237446627",
+        "created_at": "2026-12-15T17:32:38.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T18:32:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132891598237446627"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ThrumboABBBAA/…",
+              "end": 85,
+              "expanded_url": "https://twitter.com/ThrumboABBBAA/status/2132792842707935314",
+              "start": 62,
+              "url": "https://t.co/tGOz87vY9U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132891598237446627",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132792842707935314",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "比你早出生十几年二十几年的人骑在你头上压迫你，然后你不去怪罪他们去怪罪你周围的普通同龄人（他们绝大多数甚至不是前者的孩子） https://t.co/tGOz87vY9U"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1361856317703393282",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629249366794241",
+              "name": "Clip Studio Paint"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Animation",
+              "id": "848920448297385989",
+              "name": "Animation software"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1273386679273807873",
+              "name": "3D animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629249366794241",
+              "name": "Clip Studio Paint"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          }
+        ],
+        "conversation_id": "2132792842707935314",
+        "created_at": "2026-12-15T11:00:13.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T12:00:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132792842707935314"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Croatian199410…",
+              "end": 170,
+              "expanded_url": "https://twitter.com/Croatian199410/status/2132359307404640613",
+              "start": 147,
+              "url": "https://t.co/E0gUdymFsN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132792842707935314",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3462,
+          "like_count": 81,
+          "quote_count": 4,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132359307404640613",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "因为我一天送11小时外卖\n因为我有12个小时在打螺丝\n因为我每天要加班到9点\n因为实验数据不会自己产出\n因为我的论文不会自动完成\n因为我每天值班到接近猝死\n因为个体差异和社会分工的存在，对于任意的技能，总有一部分人是不可能将其掌握的。对于这些人来说，该技能即是特权\n而AI显著地削弱了这种特权 https://t.co/E0gUdymFsN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132891598237446627",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1903,
+          "following_count": 2512,
+          "like_count": 207417,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15441
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-17T01:54:59.000Z",
+        "description": "使用暗属性魔法和破墙斧的萝莉控大叔 | 渥金和安博里的信徒 | 被黄金反复收割灰飞烟灭 | 严重神经质 意志动荡 聪明过人 | @Sana_Volfield@alive.bar",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/tempes…",
+                "end": 23,
+                "expanded_url": "https://bsky.app/profile/tempestmaiden.bsky.social",
+                "start": 0,
+                "url": "https://t.co/EmVVDphQs6"
+              }
+            ]
+          }
+        },
+        "id": "1361856317703393282",
+        "is_identity_verified": false,
+        "location": "Haumea",
+        "most_recent_tweet_id": "2132859024966332610",
+        "name": "猫目敲子🏳️‍⚧️",
+        "pinned_tweet_id": "2132222878007636427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1361856317703393282/1759520866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1932677285402058752/8Q0iwHKt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3078,
+          "following_count": 2670,
+          "like_count": 57761,
+          "listed_count": 11,
+          "media_count": 355,
+          "tweet_count": 12634
+        },
+        "url": "https://t.co/EmVVDphQs6",
+        "username": "ThrumboABBBAA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

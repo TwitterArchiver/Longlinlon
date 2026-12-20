@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2129144652465156216",
+    "created_at": "2026-12-05T09:23:37.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T10:23:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129144652465156216"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/emunn_88888x/s…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/emunn_88888x/status/2129128419363561746",
+          "start": 15,
+          "url": "https://t.co/c11lOmdsiR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129144652465156216",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129128419363561746",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这傻妞被当避孕套用了都不知道 https://t.co/c11lOmdsiR"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2129144652465156216",
+        "created_at": "2026-12-05T09:23:37.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T10:23:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129144652465156216"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/emunn_88888x/s…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/emunn_88888x/status/2129128419363561746",
+              "start": 15,
+              "url": "https://t.co/c11lOmdsiR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129144652465156216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129128419363561746",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这傻妞被当避孕套用了都不知道 https://t.co/c11lOmdsiR"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108156874965291008",
+        "conversation_id": "2129079433248354669",
+        "created_at": "2026-12-05T08:19:07.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T09:19:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129128419363561746"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129128419363561746",
+        "in_reply_to_user_id": "2108156874965291008",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 72585,
+          "like_count": 207,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129079433248354669",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "女の子のことを悪く言わないであげてください。助けてくれたし、その時1番の友達だったので"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2129144652465156216",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1896,
+          "following_count": 2497,
+          "like_count": 207168,
+          "listed_count": 7,
+          "media_count": 1427,
+          "tweet_count": 15317
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T11:26:11.000Z",
+        "description": "鍵@merry_xxoO",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "merry_xxoO"
+              }
+            ]
+          }
+        },
+        "id": "2108156874965291008",
+        "is_identity_verified": false,
+        "location": "名古屋",
+        "most_recent_tweet_id": "2129142883739709518",
+        "name": "えむにょ",
+        "pinned_tweet_id": "2108158413318553747",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108156874965291008/1791813319",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126996464861851648/4W4T5TAn_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 480,
+          "following_count": 338,
+          "like_count": 8603,
+          "listed_count": 1,
+          "media_count": 113,
+          "tweet_count": 574
+        },
+        "url": "",
+        "username": "emunn_88888x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2122615408087982134",
+    "created_at": "2026-11-17T08:58:44.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T09:58:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122615408087982134"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1785256512027336705",
+          "start": 3,
+          "username": "Cherrycoke731c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122615408087982134",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122419473777119605",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cherrycoke731c: 这下滞纳男大性压抑穷蛆用不起deepseek了，我看这是好事啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2122615408087982134",
+        "created_at": "2026-11-17T08:58:44.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T09:58:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122615408087982134"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1785256512027336705",
+              "start": 3,
+              "username": "Cherrycoke731c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122615408087982134",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122419473777119605",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cherrycoke731c: 这下滞纳男大性压抑穷蛆用不起deepseek了，我看这是好事啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1785256512027336705",
+        "conversation_id": "2122419473777119605",
+        "created_at": "2026-11-16T20:00:09.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T21:00:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122419473777119605"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122419473777119605",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1217,
+          "like_count": 71,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这下滞纳男大性压抑穷蛆用不起deepseek了，我看这是好事啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2122615408087982134",
+        "name": "露娜-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1894,
+          "following_count": 2492,
+          "like_count": 206632,
+          "listed_count": 7,
+          "media_count": 1418,
+          "tweet_count": 15183
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-30T10:35:09.000Z",
+        "description": "滞纳猪没有一个无辜的",
+        "id": "1785256512027336705",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122539565160288364",
+        "name": "桜桃可乐",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1785256512027336705/1794255694",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119888133827215361/4i8KtEGj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 445,
+          "following_count": 201,
+          "like_count": 122,
+          "listed_count": 3,
+          "media_count": 72,
+          "tweet_count": 173
+        },
+        "url": "",
+        "username": "Cherrycoke731c",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

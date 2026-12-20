@@ -1,0 +1,422 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1538607121129869313",
+          "name": "Honor of Kings"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1197906382529294337",
+          "name": "Competitive games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900552308949006",
+          "name": "MOBAs"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1538607121129869313",
+          "name": "Honor of Kings"
+        }
+      }
+    ],
+    "conversation_id": "2115748355825660306",
+    "created_at": "2026-10-29T18:58:30.000Z",
+    "display_text_range": [
+      15,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T19:58:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115880977436463277"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "636220452",
+          "start": 0,
+          "username": "ebihuryahurya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115880977436463277",
+    "in_reply_to_user_id": "636220452",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115748355825660306",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ebihuryahurya 傻逼游戏不如王者荣耀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1538607121129869313",
+              "name": "Honor of Kings"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197906382529294337",
+              "name": "Competitive games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900552308949006",
+              "name": "MOBAs"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1538607121129869313",
+              "name": "Honor of Kings"
+            }
+          }
+        ],
+        "conversation_id": "2115748355825660306",
+        "created_at": "2026-10-29T18:58:30.000Z",
+        "display_text_range": [
+          15,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T19:58:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115880977436463277"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "636220452",
+              "start": 0,
+              "username": "ebihuryahurya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115880977436463277",
+        "in_reply_to_user_id": "636220452",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115748355825660306",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ebihuryahurya 傻逼游戏不如王者荣耀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "636220452",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          }
+        ],
+        "conversation_id": "2115748355825660306",
+        "created_at": "2026-10-29T10:11:31.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:11:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115748355825660306"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/obuyanTV/statu…",
+              "end": 151,
+              "expanded_url": "https://twitter.com/obuyanTV/status/2115367417312678129",
+              "start": 128,
+              "url": "https://t.co/VWiVamMChk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115748355825660306",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {},
+          "text": "ぜひLoLにきてください。\nみんなやさしくて、あったかいゲームですよ。\nここには、5人で力を合わせる喜びがあります。\nはじめて会った仲間と、ひとつの目標に向かって走る。\n言葉が通じなくても、ピン1つで気持ちは伝わります。たくさん鳴らしてくれる人もいます。\n\n170体をこえるチャンピオンが、あなたを待っています。\nきっと「この子だ」と思える相棒に出会えるはずです。\n出会えなくても大丈夫。毎週新しいスキンが、あなたを応援してくれます。\nゲームの中では、いろんな季節がめぐります。\n春には新しいアイテム、夏には大きなパッチ、秋には世界大会。\nそして冬には、ランクがそっとリセットされます。何度でも、やり直せるのです。\n勝った日は、仲間と「GG」と言い合って笑いましょう。\n負けた日も、「GG」と言えば、それでおしまい。\nいつだって次の試合が、すぐそこにあります。本当に、すぐそこに。\n\n10年以上、世界中の人に愛されてきた理由が、きっとわかります。\nあなたの毎日に、ちょっとした熱を。\nLoLは、今日もあなたを待っています。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 345,
+          "impression_count": 554708,
+          "like_count": 6156,
+          "quote_count": 232,
+          "reply_count": 35,
+          "retweet_count": 1368
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115367417312678129",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "ぜひLoLにきてください。\nみんなやさしくて、あったかいゲームですよ。\nここには、5人で力を合わせる喜びがあります。\nはじめて会った仲間と、ひとつの目標に向かって走る。\n言葉が通じなくても、ピン1つで気持ちは伝わります。たくさん鳴らしてくれる人もいます。 https://t.co/VWiVamMChk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2115880977436463277",
+        "name": "loud爱偷冠军-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1895,
+          "following_count": 2479,
+          "like_count": 205174,
+          "listed_count": 7,
+          "media_count": 1416,
+          "tweet_count": 15105
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-07-15T12:14:03.000Z",
+        "description": "I'm Pro LoL player with @esports_hawks\nEvi stream https://t.co/KGcq42K6Iy youtubeでLoL解説しています。お仕事、ご依頼のご連絡はチームマネージャーのdmにお願いします 　@PenberYasu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 24,
+                "username": "esports_hawks"
+              },
+              {
+                "end": 137,
+                "start": 126,
+                "username": "PenberYasu"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "twitch.tv/evinmotv",
+                "end": 73,
+                "expanded_url": "https://www.twitch.tv/evinmotv",
+                "start": 50,
+                "url": "https://t.co/KGcq42K6Iy"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCqWIp…",
+                "end": 23,
+                "expanded_url": "http://www.youtube.com/channel/UCqWIpAZsfdtfh6qNDs1XQNA?sub_confirmation=1",
+                "start": 0,
+                "url": "https://t.co/ZW6rgkhaT7"
+              }
+            ]
+          }
+        },
+        "id": "636220452",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115772752586313747",
+        "name": "SHG Evi/えびンモ",
+        "pinned_tweet_id": "2095806957156454908",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/636220452/1775028901",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078852844162269184/DUwMAPzc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111707,
+          "following_count": 8425,
+          "like_count": 31870,
+          "listed_count": 765,
+          "media_count": 3752,
+          "tweet_count": 95198
+        },
+        "url": "https://t.co/ZW6rgkhaT7",
+        "username": "ebihuryahurya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

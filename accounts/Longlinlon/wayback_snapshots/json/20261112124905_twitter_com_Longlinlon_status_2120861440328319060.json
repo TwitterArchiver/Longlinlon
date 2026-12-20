@@ -1,0 +1,447 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1236052936121151488",
+          "name": "Chainsaw Man"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1236052936121151488",
+          "name": "Chainsaw Man"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      }
+    ],
+    "conversation_id": "2120861440328319060",
+    "created_at": "2026-11-12T12:49:05.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T13:49:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120861440328319060"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Akari01a/statu…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/Akari01a/status/2120525771861291368",
+          "start": 6,
+          "url": "https://t.co/tPPyILt7zM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120861440328319060",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120525771861291368",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "抄袭就抄袭 https://t.co/tPPyILt7zM"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33633,
+        "height": 728,
+        "media_key": "7_2048052366323437568",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2048052366323437568/pu/img/cn4tEcuzI0_1sQ0I.jpg",
+        "public_metrics": {
+          "view_count": 999253
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2048052366323437568/pu/vid/avc1/320x404/5SCpHKHHCfh31r4d.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2048052366323437568/pu/vid/avc1/480x606/ViRNHLAn9zbTMYWE.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2048052366323437568/pu/vid/avc1/576x728/hXHeVfMCCPlJ4bgm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2048052366323437568/pu/pl/jeHOkr_VqBclGONO.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1236052936121151488",
+              "name": "Chainsaw Man"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1236052936121151488",
+              "name": "Chainsaw Man"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          }
+        ],
+        "conversation_id": "2120861440328319060",
+        "created_at": "2026-11-12T12:49:05.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:49:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120861440328319060"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Akari01a/statu…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/Akari01a/status/2120525771861291368",
+              "start": 6,
+              "url": "https://t.co/tPPyILt7zM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120861440328319060",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120525771861291368",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "抄袭就抄袭 https://t.co/tPPyILt7zM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2048052366323437568"
+          ],
+          "media_source_tweet_id": [
+            "2048052416227242344"
+          ]
+        },
+        "author_id": "2013241850627510272",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1236052936121151488",
+              "name": "Chainsaw Man"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1236052936121151488",
+              "name": "Chainsaw Man"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          }
+        ],
+        "conversation_id": "2120525771861291368",
+        "created_at": "2026-11-11T14:35:16.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:35:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120525771861291368"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F0oCDmCFoj",
+              "end": 95,
+              "expanded_url": "https://x.com/MiyuSuzukiX/status/2048052416227242344/video/1",
+              "media_key": "7_2048052366323437568",
+              "start": 72,
+              "url": "https://t.co/F0oCDmCFoj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120525771861291368",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "7_2048052366323437568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 849,
+          "impression_count": 140475,
+          "like_count": 3182,
+          "quote_count": 49,
+          "reply_count": 6,
+          "retweet_count": 429
+        },
+        "reply_settings": "everyone",
+        "text": "All movie references in Chainsaw man movie  , it is done so beautifully https://t.co/F0oCDmCFoj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2120861440328319060",
+        "name": "露娜-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 2482,
+          "like_count": 206089,
+          "listed_count": 7,
+          "media_count": 1418,
+          "tweet_count": 15151
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-19T13:27:43.000Z",
+        "description": "Biased toward my favs",
+        "id": "2013241850627510272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120795080080625941",
+        "name": "Akari",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013241850627510272/1783519090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074855565734641664/rq80jXoI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8273,
+          "following_count": 102,
+          "like_count": 11534,
+          "listed_count": 7,
+          "media_count": 141,
+          "tweet_count": 1302
+        },
+        "url": "",
+        "username": "Akari01a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

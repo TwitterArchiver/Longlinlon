@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2131097417194074532",
+    "created_at": "2026-12-10T18:43:12.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T19:43:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131097417194074532"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1606946969049600000",
+          "start": 3,
+          "username": "0AMinCalabasas"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131097417194074532",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131006028527595768",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @0AMinCalabasas: 叶文洁你他妈到底按没按"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2131097417194074532",
+        "created_at": "2026-12-10T18:43:12.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T19:43:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131097417194074532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1606946969049600000",
+              "start": 3,
+              "username": "0AMinCalabasas"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131097417194074532",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131006028527595768",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @0AMinCalabasas: 叶文洁你他妈到底按没按"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1606946969049600000",
+        "conversation_id": "2131006028527595768",
+        "created_at": "2026-12-10T12:40:04.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T13:40:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131006028527595768"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131006028527595768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 15955,
+          "like_count": 610,
+          "quote_count": 10,
+          "reply_count": 11,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "叶文洁你他妈到底按没按"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2131097417194074532",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130352731189809152/kzd7KPJj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1897,
+          "following_count": 2499,
+          "like_count": 207514,
+          "listed_count": 7,
+          "media_count": 1430,
+          "tweet_count": 15369
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-25T09:36:42.000Z",
+        "description": "譬如朝露",
+        "id": "1606946969049600000",
+        "is_identity_verified": false,
+        "location": "Silent Hill",
+        "most_recent_tweet_id": "2131010299964821774",
+        "name": "Daiquiri",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1606946969049600000/1787061062",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106521302328872960/blgrcZ94_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5000,
+          "following_count": 398,
+          "like_count": 12557,
+          "listed_count": 16,
+          "media_count": 188,
+          "tweet_count": 4017
+        },
+        "url": "",
+        "username": "0AMinCalabasas",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

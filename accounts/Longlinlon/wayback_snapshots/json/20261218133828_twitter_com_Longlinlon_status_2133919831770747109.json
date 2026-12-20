@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2133703899970449430",
+    "created_at": "2026-12-18T13:38:28.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T14:38:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133919831770747109"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2084211649133842432",
+          "start": 0,
+          "username": "vvii3tvv00d3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133919831770747109",
+    "in_reply_to_user_id": "2084211649133842432",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133703899970449430",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@vvii3tvv00d3 完全公畜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2133703899970449430",
+        "created_at": "2026-12-18T13:38:28.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T14:38:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133919831770747109"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2084211649133842432",
+              "start": 0,
+              "username": "vvii3tvv00d3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133919831770747109",
+        "in_reply_to_user_id": "2084211649133842432",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133703899970449430",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@vvii3tvv00d3 完全公畜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2084211649133842432",
+        "conversation_id": "2133703899970449430",
+        "created_at": "2026-12-17T23:20:26.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T00:20:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133703899970449430"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dpufxu3zgq4882…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/dpufxu3zgq4882/status/2133698202495078578",
+              "start": 25,
+              "url": "https://t.co/ceSYbUj7Zx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133703899970449430",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3791,
+          "like_count": 80,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133698202495078578",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我幸福者退让了，这是一个自称是跨女的存在说出的话 https://t.co/ceSYbUj7Zx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2133919831770747109",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1901,
+          "following_count": 2522,
+          "like_count": 208150,
+          "listed_count": 7,
+          "media_count": 1435,
+          "tweet_count": 15518
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-03T09:35:54.000Z",
+        "description": "",
+        "id": "2084211649133842432",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133902809003356230",
+        "name": "🦴",
+        "pinned_tweet_id": "2091089435429634133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084211649133842432/1785855192",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094696472201863168/aW1I7ZMM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 42,
+          "like_count": 3559,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 402
+        },
+        "url": "",
+        "username": "vvii3tvv00d3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

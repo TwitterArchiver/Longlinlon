@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_1778380217503092736"
+      ],
+      "media_source_tweet_id": [
+        "1778380298893541445"
+      ]
+    },
+    "author_id": "1596416860752207872",
+    "conversation_id": "2120134552832323674",
+    "created_at": "2026-11-10T12:40:42.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T13:40:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120134552832323674"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2148984097",
+          "start": 3,
+          "username": "1_1087"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ocx7TakZqt",
+          "end": 40,
+          "expanded_url": "https://x.com/1_1087/status/1778380298893541445/video/1",
+          "media_key": "13_1778380217503092736",
+          "start": 17,
+          "url": "https://t.co/ocx7TakZqt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120134552832323674",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_1778380217503092736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20074
+    },
+    "referenced_tweets": [
+      {
+        "id": "1778380298893541445",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1_1087: 近況報告 https://t.co/ocx7TakZqt"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30916,
+        "height": 1080,
+        "media_key": "13_1778380217503092736",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1778380217503092736/img/SqS_UveiyLFxb931.jpg",
+        "public_metrics": {
+          "view_count": 1785123
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1778380217503092736/vid/avc1/480x270/8V_EwUeXeGb24mjx.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1778380217503092736/vid/avc1/640x360/7sATLImkfRZR4iXh.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1778380217503092736/vid/avc1/1280x720/J5IOzkRH-rloe8FK.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1778380217503092736/pl/2fqWVSZvxKE6em5Z.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1778380217503092736"
+          ],
+          "media_source_tweet_id": [
+            "1778380298893541445"
+          ]
+        },
+        "author_id": "1596416860752207872",
+        "conversation_id": "2120134552832323674",
+        "created_at": "2026-11-10T12:40:42.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:40:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120134552832323674"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2148984097",
+              "start": 3,
+              "username": "1_1087"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ocx7TakZqt",
+              "end": 40,
+              "expanded_url": "https://x.com/1_1087/status/1778380298893541445/video/1",
+              "media_key": "13_1778380217503092736",
+              "start": 17,
+              "url": "https://t.co/ocx7TakZqt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120134552832323674",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_1778380217503092736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20074
+        },
+        "referenced_tweets": [
+          {
+            "id": "1778380298893541445",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1_1087: 近況報告 https://t.co/ocx7TakZqt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1778380217503092736"
+          ]
+        },
+        "author_id": "2148984097",
+        "conversation_id": "1778380298893541445",
+        "created_at": "2024-04-11T11:11:18.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2024-04-11T12:11:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1778380298893541445"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ocx7TakZqt",
+              "end": 28,
+              "expanded_url": "https://x.com/1_1087/status/1778380298893541445/video/1",
+              "media_key": "13_1778380217503092736",
+              "start": 5,
+              "url": "https://t.co/ocx7TakZqt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1778380298893541445",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_1778380217503092736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16966,
+          "impression_count": 4921536,
+          "like_count": 97780,
+          "quote_count": 1144,
+          "reply_count": 322,
+          "retweet_count": 20074
+        },
+        "reply_settings": "everyone",
+        "text": "近況報告 https://t.co/ocx7TakZqt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2120134552832323674",
+        "name": "耍起-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1894,
+          "following_count": 2479,
+          "like_count": 205887,
+          "listed_count": 7,
+          "media_count": 1417,
+          "tweet_count": 15139
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-10-22T12:56:01.000Z",
+        "description": "comic artist｜illustrator｜ YOUTUBE https://t.co/LO1oqpdeCD｜\nLINK＆CONTACT https://t.co/XEwpOmcXf9｜SUB @1_1087sub",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 100,
+                "username": "1_1087sub"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/@itohana_",
+                "end": 57,
+                "expanded_url": "https://www.youtube.com/@itohana_",
+                "start": 34,
+                "url": "https://t.co/LO1oqpdeCD"
+              },
+              {
+                "display_url": "potofu.me/itohana",
+                "end": 95,
+                "expanded_url": "https://potofu.me/itohana",
+                "start": 72,
+                "url": "https://t.co/XEwpOmcXf9"
+              }
+            ]
+          }
+        },
+        "id": "2148984097",
+        "is_identity_verified": false,
+        "location": "Fenrir",
+        "most_recent_tweet_id": "2120054252366438655",
+        "name": "イトハナ🐤🌼",
+        "pinned_tweet_id": "2119427960524644408",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2148984097/1718592452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1550743221239566336/c4bMVvWQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396868,
+          "following_count": 870,
+          "like_count": 34438,
+          "listed_count": 2886,
+          "media_count": 841,
+          "tweet_count": 41626
+        },
+        "url": "",
+        "username": "1_1087",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

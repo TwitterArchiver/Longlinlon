@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2126369579723305428",
+    "created_at": "2026-11-27T17:36:28.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T18:36:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126369579723305428"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1776130152604246016",
+          "start": 3,
+          "username": "N0669627127834"
+        },
+        {
+          "end": 28,
+          "id": "1552948850087718912",
+          "start": 20,
+          "username": "yumiacn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126369579723305428",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126243659766960620",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @N0669627127834: @yumiacn 恋与深鲸VS尘白鲸区，你们知道吗？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2126369579723305428",
+        "created_at": "2026-11-27T17:36:28.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:36:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126369579723305428"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1776130152604246016",
+              "start": 3,
+              "username": "N0669627127834"
+            },
+            {
+              "end": 28,
+              "id": "1552948850087718912",
+              "start": 20,
+              "username": "yumiacn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126369579723305428",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126243659766960620",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @N0669627127834: @yumiacn 恋与深鲸VS尘白鲸区，你们知道吗？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1776130152604246016",
+        "conversation_id": "2126229014813749381",
+        "created_at": "2026-11-27T09:16:06.000Z",
+        "display_text_range": [
+          9,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:16:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126243659766960620"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1552948850087718912",
+              "start": 0,
+              "username": "yumiacn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126243659766960620",
+        "in_reply_to_user_id": "1552948850087718912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 16926,
+          "like_count": 244,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126229014813749381",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yumiacn 恋与深鲸VS尘白鲸区，你们知道吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2126369579723305428",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 2485,
+          "like_count": 206830,
+          "listed_count": 7,
+          "media_count": 1420,
+          "tweet_count": 15249
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-05T06:10:13.000Z",
+        "description": "",
+        "id": "1776130152604246016",
+        "is_identity_verified": false,
+        "location": "Mons-en-Baroeul, France",
+        "most_recent_tweet_id": "2126243659766960620",
+        "name": "N",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1952758527069466624/9Oih5gkI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 43,
+          "like_count": 85,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "N0669627127834",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-29T09:27:28.000Z",
+        "description": "起点签约作者/BTC/日语/口琴\n前王者荣耀项目编导（已离职）\n长篇网文在更，有行情时交易，没行情时写书\n马斯洛需求理论忠实践行者，人生的终极目标就是自我实现",
+        "id": "1552948850087718912",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126356405540225211",
+        "name": "海螺",
+        "pinned_tweet_id": "2125040499941851618",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552948850087718912/1791523648",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108427922709344256/GOK4WSCk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5045,
+          "following_count": 4019,
+          "like_count": 7923,
+          "listed_count": 9,
+          "media_count": 931,
+          "tweet_count": 6145
+        },
+        "url": "",
+        "username": "yumiacn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2133038148120912003",
+    "created_at": "2026-12-16T04:48:41.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T05:48:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133061731887071597"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1905944653473665024",
+          "start": 0,
+          "username": "Aliesine"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133061731887071597",
+    "in_reply_to_user_id": "1905944653473665024",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133038148120912003",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aliesine 可爱"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3712,
+        "media_key": "3_2133038104315633664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZoS2sQbIAAfK6Z.jpg",
+        "width": 3013
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2133038148120912003",
+        "created_at": "2026-12-16T04:48:41.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T05:48:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133061731887071597"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1905944653473665024",
+              "start": 0,
+              "username": "Aliesine"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133061731887071597",
+        "in_reply_to_user_id": "1905944653473665024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133038148120912003",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aliesine 可爱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133038104315633664"
+          ]
+        },
+        "author_id": "1905944653473665024",
+        "conversation_id": "2133038148120912003",
+        "created_at": "2026-12-16T03:14:59.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T04:14:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133038148120912003"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B9g2qJVBpZ",
+              "end": 46,
+              "expanded_url": "https://x.com/Aliesine/status/2133038148120912003/photo/1",
+              "media_key": "3_2133038104315633664",
+              "start": 23,
+              "url": "https://t.co/B9g2qJVBpZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133038148120912003",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133038104315633664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 501,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "第一次学会自己扎小辫子 ，感觉比散发好看 ( https://t.co/B9g2qJVBpZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2133061731887071597",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1901,
+          "following_count": 2518,
+          "like_count": 207591,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15464
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-29T11:26:43.000Z",
+        "description": "𝑺𝒐𝒍𝒂 𝑽𝒆𝒓𝒊𝒕𝒂𝒕𝒆, 𝑺𝒐𝒍𝒂 𝑶𝒓𝒅𝒊𝒏𝒆.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Aliesine",
+                "end": 23,
+                "expanded_url": "http://t.me/Aliesine",
+                "start": 0,
+                "url": "https://t.co/s7xQeEdOuw"
+              }
+            ]
+          }
+        },
+        "id": "1905944653473665024",
+        "is_identity_verified": true,
+        "location": "新英格兰",
+        "most_recent_tweet_id": "2133038148120912003",
+        "name": "𝑨𝒍𝒊𝒆𝒔",
+        "pinned_tweet_id": "2131578649703047204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1905944653473665024/1795182436",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131532178836316160/wnVNRyWK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 750,
+          "following_count": 709,
+          "like_count": 1594,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 557
+        },
+        "url": "https://t.co/s7xQeEdOuw",
+        "username": "Aliesine",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

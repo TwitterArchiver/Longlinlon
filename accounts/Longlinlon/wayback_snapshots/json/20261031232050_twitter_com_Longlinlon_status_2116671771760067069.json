@@ -1,0 +1,504 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "Hip-Hop/Rap",
+          "id": "810937888334487552",
+          "name": "Rap"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Hip-Hop/Rap",
+          "id": "810937888334487552",
+          "name": "Rap"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291184917221535744",
+          "name": "Hip hop"
+        }
+      }
+    ],
+    "conversation_id": "2116671771760067069",
+    "created_at": "2026-10-31T23:20:50.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T00:20:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116671771760067069"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/whyyoutouzhele…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/whyyoutouzhele/status/2116435001377988781",
+          "start": 23,
+          "url": "https://t.co/XG7D0I6T4p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116671771760067069",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116435001377988781",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "很遗憾的告诉大家，法老要离开我们一段时间了😄 https://t.co/XG7D0I6T4p"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2560,
+        "media_key": "3_2116394784868937729",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV7x1_yaMAEQXD8.jpg",
+        "width": 1177
+      },
+      {
+        "height": 731,
+        "media_key": "3_2116395045146546176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV7yFJZbUAAAJzP.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2560,
+        "media_key": "3_2116395043821137920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV7yFEdbMAArMMA.jpg",
+        "width": 1177
+      },
+      {
+        "height": 530,
+        "media_key": "3_2116395064201224193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV7yGQYaoAEBO53.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Hip-Hop/Rap",
+              "id": "810937888334487552",
+              "name": "Rap"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Hip-Hop/Rap",
+              "id": "810937888334487552",
+              "name": "Rap"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291184917221535744",
+              "name": "Hip hop"
+            }
+          }
+        ],
+        "conversation_id": "2116671771760067069",
+        "created_at": "2026-10-31T23:20:50.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T00:20:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116671771760067069"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2116435001377988781",
+              "start": 23,
+              "url": "https://t.co/XG7D0I6T4p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116671771760067069",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116435001377988781",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很遗憾的告诉大家，法老要离开我们一段时间了😄 https://t.co/XG7D0I6T4p"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116394784868937729",
+            "3_2116395045146546176",
+            "3_2116395043821137920",
+            "3_2116395064201224193"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Hip-Hop/Rap",
+              "id": "810937888334487552",
+              "name": "Rap"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Hip-Hop/Rap",
+              "id": "810937888334487552",
+              "name": "Rap"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291184917221535744",
+              "name": "Hip hop"
+            }
+          }
+        ],
+        "conversation_id": "2116435001377988781",
+        "created_at": "2026-10-31T07:40:00.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T08:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116435001377988781"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7ivpLrPUGg",
+              "end": 170,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2116435001377988781/photo/1",
+              "media_key": "3_2116394784868937729",
+              "start": 147,
+              "url": "https://t.co/7ivpLrPUGg"
+            },
+            {
+              "display_url": "pic.x.com/7ivpLrPUGg",
+              "end": 170,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2116435001377988781/photo/1",
+              "media_key": "3_2116395045146546176",
+              "start": 147,
+              "url": "https://t.co/7ivpLrPUGg"
+            },
+            {
+              "display_url": "pic.x.com/7ivpLrPUGg",
+              "end": 170,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2116435001377988781/photo/1",
+              "media_key": "3_2116395043821137920",
+              "start": 147,
+              "url": "https://t.co/7ivpLrPUGg"
+            },
+            {
+              "display_url": "pic.x.com/7ivpLrPUGg",
+              "end": 170,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2116435001377988781/photo/1",
+              "media_key": "3_2116395064201224193",
+              "start": 147,
+              "url": "https://t.co/7ivpLrPUGg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116435001377988781",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116394784868937729"
+          },
+          {
+            "media_key": "3_2116395045146546176"
+          },
+          {
+            "media_key": "3_2116395043821137920"
+          },
+          {
+            "media_key": "3_2116395064201224193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "法老新歌被指藏头“文革万岁”\n\n10月31日，说唱歌手法老发布新专辑《年轻人的一生》。\n其中《十月》的歌词“文天祥或者是屈原／革职掉玉帝我们再齐天／万年不变的／碎不掉的信念”，被网友指出行首以“文、革、万、碎”的谐音暗藏“文革万岁”；连同上一行“新新的新青年理念”，又被解读为“新文革万岁”。\n\n同张专辑的《天黑了》还唱道：“我看着窗外的红旗飘扬，窗内却在对蛋糕分尸”“天太黑了，我已经无法用拳头打伤这座吃人的城市”。\n\n法老回应称：“我从来没有这方面的意思和创作意图，一切只是巧合”，并表示为避免带给大家“不好的听歌体验”，会将相关歌词消音。\n最新歌词截图中，“革职掉玉帝”显示为星号。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 469,
+          "impression_count": 692010,
+          "like_count": 2077,
+          "quote_count": 13,
+          "reply_count": 175,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "法老新歌被指藏头“文革万岁”\n\n10月31日，说唱歌手法老发布新专辑《年轻人的一生》。\n其中《十月》的歌词“文天祥或者是屈原／革职掉玉帝我们再齐天／万年不变的／碎不掉的信念”，被网友指出行首以“文、革、万、碎”的谐音暗藏“文革万岁”；连同上一行“新新的新青年理念”，又被解读为“新文革万岁”。 https://t.co/7ivpLrPUGg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2116671771760067069",
+        "name": "loud爱偷冠军-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1896,
+          "following_count": 2478,
+          "like_count": 205319,
+          "listed_count": 7,
+          "media_count": 1416,
+          "tweet_count": 15111
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2116671582253064551",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2115735390699053344",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2277998,
+          "following_count": 1083,
+          "like_count": 10675,
+          "listed_count": 8959,
+          "media_count": 56118,
+          "tweet_count": 63522
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

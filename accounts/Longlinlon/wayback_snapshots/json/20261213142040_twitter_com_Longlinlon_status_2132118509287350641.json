@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124275999122866176"
+      ],
+      "media_source_tweet_id": [
+        "2124340904643445145"
+      ]
+    },
+    "author_id": "1596416860752207872",
+    "conversation_id": "2132118509287350641",
+    "created_at": "2026-12-13T14:20:40.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T15:20:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132118509287350641"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1222310931868409856",
+          "start": 3,
+          "username": "Trannyrudie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uVBrdAAw9W",
+          "end": 53,
+          "expanded_url": "https://x.com/Trannyrudie/status/2124340904643445145/photo/1",
+          "media_key": "3_2124275999122866176",
+          "start": 30,
+          "url": "https://t.co/uVBrdAAw9W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132118509287350641",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124275999122866176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 100
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124340904643445145",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Trannyrudie: 反杀奎桑提 私信我看视频 https://t.co/uVBrdAAw9W"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 869,
+        "media_key": "3_2124275999122866176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXrxxCybQAA4AE7.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124275999122866176"
+          ],
+          "media_source_tweet_id": [
+            "2124340904643445145"
+          ]
+        },
+        "author_id": "1596416860752207872",
+        "conversation_id": "2132118509287350641",
+        "created_at": "2026-12-13T14:20:40.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T15:20:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132118509287350641"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1222310931868409856",
+              "start": 3,
+              "username": "Trannyrudie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uVBrdAAw9W",
+              "end": 53,
+              "expanded_url": "https://x.com/Trannyrudie/status/2124340904643445145/photo/1",
+              "media_key": "3_2124275999122866176",
+              "start": 30,
+              "url": "https://t.co/uVBrdAAw9W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132118509287350641",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124275999122866176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 100
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124340904643445145",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Trannyrudie: 反杀奎桑提 私信我看视频 https://t.co/uVBrdAAw9W"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124275999122866176"
+          ]
+        },
+        "author_id": "1222310931868409856",
+        "conversation_id": "2124340904643445145",
+        "created_at": "2026-11-22T03:15:14.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:15:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124340904643445145"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uVBrdAAw9W",
+              "end": 36,
+              "expanded_url": "https://x.com/Trannyrudie/status/2124340904643445145/photo/1",
+              "media_key": "3_2124275999122866176",
+              "start": 13,
+              "url": "https://t.co/uVBrdAAw9W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124340904643445145",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124275999122866176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 558,
+          "impression_count": 480281,
+          "like_count": 2847,
+          "quote_count": 7,
+          "reply_count": 380,
+          "retweet_count": 100
+        },
+        "reply_settings": "everyone",
+        "text": "反杀奎桑提 私信我看视频 https://t.co/uVBrdAAw9W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132118509287350641",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130352731189809152/kzd7KPJj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1895,
+          "following_count": 2501,
+          "like_count": 206782,
+          "listed_count": 7,
+          "media_count": 1430,
+          "tweet_count": 15397
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-29T00:10:19.000Z",
+        "description": "Ru宝📍LA🇺🇸ts🏳️‍⚧️|366门槛🚪zfb口令🧧\nOnlyfans：https://t.co/PsxSbj1x4Y\nFansone：https://t.co/DTqkUe5Xev",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "onlyfans.com/trannyrudie",
+                "end": 61,
+                "expanded_url": "https://onlyfans.com/trannyrudie",
+                "start": 38,
+                "url": "https://t.co/PsxSbj1x4Y"
+              },
+              {
+                "display_url": "fansone.co/Trannyrudie",
+                "end": 93,
+                "expanded_url": "https://fansone.co/Trannyrudie",
+                "start": 70,
+                "url": "https://t.co/DTqkUe5Xev"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "link.me/trannyrudie",
+                "end": 23,
+                "expanded_url": "https://link.me/trannyrudie",
+                "start": 0,
+                "url": "https://t.co/grhVZnyOt2"
+              }
+            ]
+          }
+        },
+        "id": "1222310931868409856",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2128195476189233581",
+        "name": "Rudie",
+        "pinned_tweet_id": "2124340904643445145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1222310931868409856/1793013611",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076629340989902848/AR3AhrKY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 345141,
+          "following_count": 828,
+          "like_count": 188,
+          "listed_count": 940,
+          "media_count": 75,
+          "tweet_count": 3409
+        },
+        "url": "https://t.co/grhVZnyOt2",
+        "username": "Trannyrudie",
+        "verified": true,
+        "verified_type": "blue",
+        "withheld": {
+          "country_codes": [
+            "ID",
+            "PK",
+            "TR"
+          ]
+        }
+      }
+    ]
+  }
+}

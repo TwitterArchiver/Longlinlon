@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2123219718664245511",
+    "created_at": "2026-11-19T07:58:19.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T08:58:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123324978825482526"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2457118914",
+          "start": 0,
+          "username": "PolymarketLoL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123324978825482526",
+    "in_reply_to_user_id": "2457118914",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123219718664245511",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PolymarketLoL 发条我们赢了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2123167543598743552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXcBocLXgAAyVcC.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2123219718664245511",
+        "created_at": "2026-11-19T07:58:19.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T08:58:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123324978825482526"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2457118914",
+              "start": 0,
+              "username": "PolymarketLoL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123324978825482526",
+        "in_reply_to_user_id": "2457118914",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123219718664245511",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PolymarketLoL 发条我们赢了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123167543598743552"
+          ]
+        },
+        "author_id": "2457118914",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123219718664245511",
+        "created_at": "2026-11-19T01:00:03.000Z",
+        "display_text_range": [
+          0,
+          256
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123219718664245511"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "$278,145 has traded on \"League of Legends Global Power Ranki...\" as of November 19, 2026. View real-time odds or trade on The World’s Largest Prediction Market™",
+              "display_url": "polymarket.com/r/XpMJPd5",
+              "end": 256,
+              "expanded_url": "https://polymarket.com/r/XpMJPd5",
+              "images": [
+                {
+                  "height": 418,
+                  "url": "https://pbs.twimg.com/news_img/2123219766768799744/3-U0EDvs?format=png&name=orig",
+                  "width": 800
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2123219766768799744/3-U0EDvs?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 233,
+              "status": 200,
+              "title": "League of Legends Global Power Rankings Post Worlds: Rank 1",
+              "unwound_url": "https://polymarket.com/event/league-of-legends-global-power-rankings-post-worlds-rank-1-20260729165154424?utm_source=twitter&utm_medium=organic&utm_campaign=%40PolymarketLoL&dub_id=ciHVODYSvzwQwgYG",
+              "url": "https://t.co/D6NxdeGmci"
+            },
+            {
+              "display_url": "pic.x.com/HbJUnr77wb",
+              "end": 280,
+              "expanded_url": "https://x.com/PolymarketLoL/status/2123219718664245511/photo/1",
+              "media_key": "3_2123167543598743552",
+              "start": 257,
+              "url": "https://t.co/HbJUnr77wb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123219718664245511",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2123167543598743552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 98,
+          "impression_count": 115933,
+          "like_count": 1373,
+          "quote_count": 122,
+          "reply_count": 32,
+          "retweet_count": 101
+        },
+        "reply_settings": "everyone",
+        "text": "🚨 NEW: These are the champions leading each BLG 🇨🇳 player's Worlds 2026 skin poll so far  ‼️\n\n⚔️ Bin: Gwen\n🌲 Xun: Wukong\n🔮 Knight: Orianna (2 skins as MVP)\n🏹 Viper: Cassiopeia\n🛡️ ON: Neeko\n\n▫️which skin do you want?  🤔\n\nTrade here:\n🔗https://t.co/D6NxdeGmci https://t.co/HbJUnr77wb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2123324978825482526",
+        "name": "露娜-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1889,
+          "following_count": 2489,
+          "like_count": 206538,
+          "listed_count": 7,
+          "media_count": 1418,
+          "tweet_count": 15202
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2005664281002491904/bz2ZO_nU_bigger.jpg",
+          "description": "Polymarket",
+          "url": "https://twitter.com/Polymarket",
+          "user_id": [
+            "1261335549215989760"
+          ]
+        },
+        "created_at": "2014-04-21T21:02:55.000Z",
+        "description": "No limits. No house. Instant cashouts.\nReal-time odds & forecasts for every LoL match.\nPowered by @Polymarket.\nDiscord: https://t.co/jY9k05GYWI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 109,
+                "start": 98,
+                "username": "Polymarket"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/polymarketespo…",
+                "end": 143,
+                "expanded_url": "https://discord.gg/polymarketesports",
+                "start": 120,
+                "url": "https://t.co/jY9k05GYWI"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "polymarket.com/esports/league…",
+                "end": 23,
+                "expanded_url": "https://polymarket.com/esports/league-of-legends/games",
+                "start": 0,
+                "url": "https://t.co/Ftp3QNtJyy"
+              }
+            ]
+          }
+        },
+        "id": "2457118914",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123322132243640387",
+        "name": "Polymarket League of Legends",
+        "pinned_tweet_id": "2122780537261830255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2457118914/1779995522",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064800013138477056/qMsXweXi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21531,
+          "following_count": 578,
+          "like_count": 143326,
+          "listed_count": 78,
+          "media_count": 4951,
+          "tweet_count": 6457
+        },
+        "url": "https://t.co/Ftp3QNtJyy",
+        "username": "PolymarketLoL",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

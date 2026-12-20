@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2129919383443239307",
+    "created_at": "2026-12-07T12:42:07.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T13:42:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129919383443239307"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wngzhngchn5259…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/wngzhngchn5259/status/2129632673207644559",
+          "start": 14,
+          "url": "https://t.co/BNFVaRHWCL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129919383443239307",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129632673207644559",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "全中国最不被害妄想症的性别 https://t.co/BNFVaRHWCL"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2129919383443239307",
+        "created_at": "2026-12-07T12:42:07.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T13:42:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129919383443239307"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wngzhngchn5259…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/wngzhngchn5259/status/2129632673207644559",
+              "start": 14,
+              "url": "https://t.co/BNFVaRHWCL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129919383443239307",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129632673207644559",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "全中国最不被害妄想症的性别 https://t.co/BNFVaRHWCL"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1743301594618208256",
+        "conversation_id": "2129602576811487639",
+        "created_at": "2026-12-06T17:42:50.000Z",
+        "display_text_range": [
+          12,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T18:42:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129632673207644559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1596416860752207872",
+              "start": 0,
+              "username": "Longlinlon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129632673207644559",
+        "in_reply_to_user_id": "1596416860752207872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1693,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129602576811487639",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Longlinlon 我给米充钱我还玩主机，你要给我开除人籍吗🤣"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2129919383443239307",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1896,
+          "following_count": 2499,
+          "like_count": 207125,
+          "listed_count": 7,
+          "media_count": 1427,
+          "tweet_count": 15331
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-05T16:01:21.000Z",
+        "description": "",
+        "id": "1743301594618208256",
+        "is_identity_verified": false,
+        "location": "Houston, TX",
+        "most_recent_tweet_id": "2129917827234824510",
+        "name": "mmm",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129016675517214720/V6ese-GH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 172,
+          "like_count": 1140,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 1003
+        },
+        "url": "",
+        "username": "wngzhngchn5259",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

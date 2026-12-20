@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2115511801941258273",
+    "created_at": "2026-10-28T18:31:32.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T19:31:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115511801941258273"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Turki2942353/s…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/Turki2942353/status/2115178514219725029",
+          "start": 34,
+          "url": "https://t.co/GCQe6sRV1N"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115511801941258273",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115178514219725029",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "对于有着某些特点的某类人群而言，用声带发出自己的母语还是太过困难了 https://t.co/GCQe6sRV1N"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 66247,
+        "height": 576,
+        "media_key": "7_2074814935381745664",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2074814935381745664/pu/img/0h5QBjkZPGZJZvNs.jpg",
+        "public_metrics": {
+          "view_count": 638675
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2074814935381745664/pu/vid/avc1/320x320/iE4QB7JD_DOFaFdq.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2074814935381745664/pu/vid/avc1/576x576/nQgFjgkl0nEuQjS3.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2074814935381745664/pu/pl/A0k3hSAfV-40XMy4.m3u8?v=f89"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2115511801941258273",
+        "created_at": "2026-10-28T18:31:32.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T19:31:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115511801941258273"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Turki2942353/s…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/Turki2942353/status/2115178514219725029",
+              "start": 34,
+              "url": "https://t.co/GCQe6sRV1N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115511801941258273",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115178514219725029",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对于有着某些特点的某类人群而言，用声带发出自己的母语还是太过困难了 https://t.co/GCQe6sRV1N"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2074814935381745664"
+          ],
+          "media_source_tweet_id": [
+            "2074815014595444973"
+          ]
+        },
+        "author_id": "2553288492",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115178514219725029",
+        "created_at": "2026-10-27T20:27:10.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T21:27:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115178514219725029"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OL02sOo38r",
+              "end": 125,
+              "expanded_url": "https://x.com/ksa9818141/status/2074815014595444973/video/1",
+              "media_key": "7_2074814935381745664",
+              "start": 102,
+              "url": "https://t.co/OL02sOo38r"
+            },
+            {
+              "display_url": "x.com/Vartolo_29/sta…",
+              "end": 149,
+              "expanded_url": "https://twitter.com/Vartolo_29/status/2113663940135960716",
+              "start": 126,
+              "url": "https://t.co/x7SjblrWBM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115178514219725029",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "7_2074814935381745664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 278,
+          "impression_count": 284719,
+          "like_count": 601,
+          "quote_count": 2,
+          "reply_count": 25,
+          "retweet_count": 211
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113663940135960716",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "في مقهى الانترنت ضغطت الفتاة على المقبس بالخطأ ، فانطفأ حاسوب احد اللاعبين لكن ردة فعله صدمت الجميع.\n\nhttps://t.co/OL02sOo38r https://t.co/x7SjblrWBM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2115511801941258273",
+        "name": "loud爱偷冠军-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1896,
+          "following_count": 2479,
+          "like_count": 205171,
+          "listed_count": 7,
+          "media_count": 1416,
+          "tweet_count": 15099
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-06-07T21:07:51.000Z",
+        "description": "اللهم صل وسلم على نبينا محمدﷺ 🌺.",
+        "id": "2553288492",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115443445229912299",
+        "name": "ابو تركي",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1680333118601936897/is2GzJsO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 165,
+          "like_count": 899,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 1263
+        },
+        "url": "",
+        "username": "Turki2942353",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

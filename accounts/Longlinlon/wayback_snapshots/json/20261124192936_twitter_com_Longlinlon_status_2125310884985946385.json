@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2125310884985946385",
+    "created_at": "2026-11-24T19:29:36.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T20:29:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125310884985946385"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sama_ybp/statu…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/sama_ybp/status/2125092597777813645",
+          "start": 15,
+          "url": "https://t.co/ahtYmrh1FY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125310884985946385",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125092597777813645",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "公的：我要给她一个完整的人生 https://t.co/ahtYmrh1FY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1178,
+        "media_key": "3_2125092589322080256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3Yc2VbkAA35Xb.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2125310884985946385",
+        "created_at": "2026-11-24T19:29:36.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T20:29:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125310884985946385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sama_ybp/statu…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/sama_ybp/status/2125092597777813645",
+              "start": 15,
+              "url": "https://t.co/ahtYmrh1FY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125310884985946385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125092597777813645",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "公的：我要给她一个完整的人生 https://t.co/ahtYmrh1FY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125092589322080256"
+          ]
+        },
+        "author_id": "1824369572558016516",
+        "conversation_id": "2125092597777813645",
+        "created_at": "2026-11-24T05:02:12.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T06:02:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125092597777813645"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nPOWoLeHEw",
+              "end": 61,
+              "expanded_url": "https://x.com/sama_ybp/status/2125092597777813645/photo/1",
+              "media_key": "3_2125092589322080256",
+              "start": 38,
+              "url": "https://t.co/nPOWoLeHEw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125092597777813645",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125092589322080256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1621,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "难怪deepseek又限额了\n\n集美纯文字聊90MB  这谁能烧得起？？？ https://t.co/nPOWoLeHEw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2125310884985946385",
+        "name": "露娜-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 2490,
+          "like_count": 206707,
+          "listed_count": 7,
+          "media_count": 1419,
+          "tweet_count": 15227
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T08:56:36.000Z",
+        "description": "🎓 08｜大一 ｜SWE在读｜\n订阅OpenAI200Pro、Gemini 20X Ultra\n制作梗图.或源于网络.\n如果有侵权冒犯私信我删除.",
+        "id": "1824369572558016516",
+        "is_identity_verified": false,
+        "location": "月球背面",
+        "most_recent_tweet_id": "2125286719411146896",
+        "name": "Alice",
+        "pinned_tweet_id": "2124490357098619132",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824369572558016516/1793363635",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103866108075974656/vMXdZbjy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4437,
+          "following_count": 1801,
+          "like_count": 14828,
+          "listed_count": 3,
+          "media_count": 1434,
+          "tweet_count": 10687
+        },
+        "url": "",
+        "username": "sama_ybp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Horoscope",
+          "id": "1068226612380889088",
+          "name": "Horoscope"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Aquarius",
+          "id": "1138892233556369408",
+          "name": "Aquarius"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Horoscope",
+          "id": "1068226612380889088",
+          "name": "Horoscope"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Aquarius",
+          "id": "1138892233556369408",
+          "name": "Aquarius"
+        }
+      }
+    ],
+    "conversation_id": "2133617574877577462",
+    "created_at": "2026-12-17T17:37:25.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T18:37:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133617574877577462"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Uunnlove7/stat…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/Uunnlove7/status/2133542049752514937",
+          "start": 9,
+          "url": "https://t.co/NajopX1nic"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133617574877577462",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133542049752514937",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "水瓶座play： https://t.co/NajopX1nic"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Aquarius",
+              "id": "1138892233556369408",
+              "name": "Aquarius"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Horoscope",
+              "id": "1068226612380889088",
+              "name": "Horoscope"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Aquarius",
+              "id": "1138892233556369408",
+              "name": "Aquarius"
+            }
+          }
+        ],
+        "conversation_id": "2133617574877577462",
+        "created_at": "2026-12-17T17:37:25.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T18:37:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133617574877577462"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Uunnlove7/stat…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/Uunnlove7/status/2133542049752514937",
+              "start": 9,
+              "url": "https://t.co/NajopX1nic"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133617574877577462",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133542049752514937",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "水瓶座play： https://t.co/NajopX1nic"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105661057054482432",
+        "conversation_id": "2133542049752514937",
+        "created_at": "2026-12-17T12:37:18.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T13:37:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133542049752514937"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133542049752514937",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 33200,
+          "like_count": 80,
+          "quote_count": 12,
+          "reply_count": 174,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽 我觉得跟女生出去约会吃饭用团购券特别下头。。有人懂我吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2133617574877577462",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1899,
+          "following_count": 2523,
+          "like_count": 207914,
+          "listed_count": 7,
+          "media_count": 1432,
+          "tweet_count": 15498
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T14:10:54.000Z",
+        "description": "贪财好色 仅此一号",
+        "id": "2105661057054482432",
+        "is_identity_verified": false,
+        "location": "🚪168",
+        "most_recent_tweet_id": "2133542049752514937",
+        "name": "宁宁",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105661057054482432/1790864610",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105663783897288704/py1EWnYP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114,
+          "following_count": 13,
+          "like_count": 101,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "Uunnlove7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

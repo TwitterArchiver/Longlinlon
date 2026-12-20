@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2120131028648116574",
+    "created_at": "2026-11-10T21:58:43.000Z",
+    "display_text_range": [
+      9,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T22:58:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120274982001578232"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2079489775955034112",
+          "start": 0,
+          "username": "ranow7a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120274982001578232",
+    "in_reply_to_user_id": "2079489775955034112",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120131028648116574",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ranow7a 能喜欢钊畜的都是菜逼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2120131028648116574",
+        "created_at": "2026-11-10T21:58:43.000Z",
+        "display_text_range": [
+          9,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T22:58:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120274982001578232"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2079489775955034112",
+              "start": 0,
+              "username": "ranow7a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120274982001578232",
+        "in_reply_to_user_id": "2079489775955034112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120131028648116574",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ranow7a 能喜欢钊畜的都是菜逼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079489775955034112",
+        "conversation_id": "2120131028648116574",
+        "created_at": "2026-11-10T12:26:42.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:26:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120131028648116574"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120131028648116574",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2619,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我列表里那个贱女的是个大云子，vctcn只知道edg那种，司马昭走了她还在朋友圈挺伤心的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2120274982001578232",
+        "name": "露娜-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1892,
+          "following_count": 2479,
+          "like_count": 205948,
+          "listed_count": 6,
+          "media_count": 1417,
+          "tweet_count": 15144
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T08:53:39.000Z",
+        "description": "不加vq 不互关 私信随缘回",
+        "id": "2079489775955034112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120262321926983788",
+        "name": "35t3rr^",
+        "pinned_tweet_id": "2115366195180532101",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109688679312834562/n2_eaEs4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1421,
+          "following_count": 18,
+          "like_count": 805,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 353
+        },
+        "url": "",
+        "username": "ranow7a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

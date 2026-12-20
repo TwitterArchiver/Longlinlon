@@ -1,0 +1,417 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2132725709617713152",
+    "created_at": "2026-12-15T06:33:27.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T07:33:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132725709617713152"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Sevenheaven_09…",
+          "end": 125,
+          "expanded_url": "https://twitter.com/Sevenheaven_09/status/2132447286160720247",
+          "start": 102,
+          "url": "https://t.co/652qCp62VT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132725709617713152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132447286160720247",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "爱玩二游的公母恋就是这样呀，本质床头吵架床尾和，赛博山东。顺直男打顺直女，然后顺直女打不过就踢猫效应去打男同，顺便再拐一下女同，这两个气没处撒就开始拐跨子。一路往下踢，全世界最会自称社会主义的臭水沟国家 https://t.co/652qCp62VT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2132725709617713152",
+        "created_at": "2026-12-15T06:33:27.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T07:33:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132725709617713152"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sevenheaven_09…",
+              "end": 125,
+              "expanded_url": "https://twitter.com/Sevenheaven_09/status/2132447286160720247",
+              "start": 102,
+              "url": "https://t.co/652qCp62VT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132725709617713152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132447286160720247",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "爱玩二游的公母恋就是这样呀，本质床头吵架床尾和，赛博山东。顺直男打顺直女，然后顺直女打不过就踢猫效应去打男同，顺便再拐一下女同，这两个气没处撒就开始拐跨子。一路往下踢，全世界最会自称社会主义的臭水沟国家 https://t.co/652qCp62VT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3269868530",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2132447286160720247",
+        "created_at": "2026-12-14T12:07:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T13:07:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132447286160720247"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132447286160720247",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "今天意外注意到，魔怔二游男玩家，讨厌的东西和魔怔乙游玩家竟然有重叠。遥想原神当年出了个吊带袜正太，被一堆魔怔男冲爆；今天白银之城也因为有疑似白丝男+疑似女仆装男而被口诛笔伐。魔怔男管这叫讨好集美，然后竟然有疑似魔怔女玩家出来解释说，这才不是讨好女性！这是恶臭嬷嬷！……就说好笑不好笑吧，竟然和魔怔男统一战线。这才叫低山臭水遇知音，本质上都是认为男角色不可以被凝视。想想吧，能和魔怔男唠到一起去，这脑子里装的能是啥好东西吧"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2876,
+          "like_count": 41,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "今天意外注意到，魔怔二游男玩家，讨厌的东西和魔怔乙游玩家竟然有重叠。遥想原神当年出了个吊带袜正太，被一堆魔怔男冲爆；今天白银之城也因为有疑似白丝男+疑似女仆装男而被口诛笔伐。魔怔男管这叫讨好集美，然后竟然有疑似魔怔女玩家出来解释说，这才不是讨好女性！这是恶臭嬷嬷！……就说好笑不好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132725709617713152",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130352731189809152/kzd7KPJj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1898,
+          "following_count": 2509,
+          "like_count": 207266,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15429
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-07-06T09:33:56.000Z",
+        "description": "🍎单推。随缘吃点⭐🐟️🚗。F5都有提及。重度社恐，很少回复。\n深空剧情评论见：https://t.co/fAoPvLGuAT",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "cundangdian.pages.dev",
+                "end": 62,
+                "expanded_url": "https://cundangdian.pages.dev/",
+                "start": 39,
+                "url": "https://t.co/fAoPvLGuAT"
+              }
+            ]
+          }
+        },
+        "id": "3269868530",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132719657526362135",
+        "name": "阿穆",
+        "pinned_tweet_id": "2132523120099803641",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043015376297168901/CiMz-Ngt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1770,
+          "following_count": 96,
+          "like_count": 549,
+          "listed_count": 2,
+          "media_count": 112,
+          "tweet_count": 2407
+        },
+        "url": "",
+        "username": "Sevenheaven_09",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

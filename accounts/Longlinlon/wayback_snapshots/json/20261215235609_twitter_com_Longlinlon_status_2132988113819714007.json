@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2132988113819714007",
+    "created_at": "2026-12-15T23:56:09.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T00:56:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132988113819714007"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wce1333/status…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/wce1333/status/2132445517590446168",
+          "start": 7,
+          "url": "https://t.co/ylDoWr54tK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132988113819714007",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132445517590446168",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有点像庄方宜 https://t.co/ylDoWr54tK"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 253586,
+        "height": 720,
+        "media_key": "13_2132368563017224192",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132368563017224192/img/gIRiEjpnO_BXtlI7.jpg",
+        "public_metrics": {
+          "view_count": 2348692
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132368563017224192/vid/avc1/480x270/_6bLt99KzNd0Zy0-.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132368563017224192/vid/avc1/640x360/jf7JjWe32a5BUM33.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132368563017224192/vid/avc1/1280x720/CokZx2QtVZCq3yvr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132368563017224192/pl/t8mLEopNFg95d9Ju.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2132988113819714007",
+        "created_at": "2026-12-15T23:56:09.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T00:56:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132988113819714007"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wce1333/status…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/wce1333/status/2132445517590446168",
+              "start": 7,
+              "url": "https://t.co/ylDoWr54tK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132988113819714007",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132445517590446168",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有点像庄方宜 https://t.co/ylDoWr54tK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132368563017224192"
+          ]
+        },
+        "author_id": "1584398858855288832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132445517590446168",
+        "created_at": "2026-12-14T12:00:04.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T13:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132445517590446168"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tIS8Uo7v6Z",
+              "end": 40,
+              "expanded_url": "https://x.com/wce1333/status/2132445517590446168/video/1",
+              "media_key": "13_2132368563017224192",
+              "start": 17,
+              "url": "https://t.co/tIS8Uo7v6Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132445517590446168",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2132368563017224192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1054,
+          "impression_count": 5877193,
+          "like_count": 2508,
+          "quote_count": 105,
+          "reply_count": 38,
+          "retweet_count": 501
+        },
+        "reply_settings": "everyone",
+        "text": "让人民笑一下，也是一种为人民服务 https://t.co/tIS8Uo7v6Z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132988113819714007",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1901,
+          "following_count": 2519,
+          "like_count": 207588,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15460
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-24T04:18:38.000Z",
+        "description": "「🏡生活、📰时事、🍜美食分享。🤖AI 技能探索者，🐾动物观察家，🍯维尼爱好者，偶尔会切换成🐻维尼模式。」\n\n中国朋友们的发声筒，墙内任何委屈无法发声，欢迎投稿给朕，朕替你们出一口气！🇹🇼🇹🇼",
+        "id": "1584398858855288832",
+        "is_identity_verified": true,
+        "location": "中南海",
+        "most_recent_tweet_id": "2132988111571579305",
+        "name": "庆丰维尼帝",
+        "pinned_tweet_id": "2130852090981589084",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1584398858855288832/1792231975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110561429837553664/L3VprgNa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8479,
+          "following_count": 7145,
+          "like_count": 14666,
+          "listed_count": 17,
+          "media_count": 1250,
+          "tweet_count": 18503
+        },
+        "url": "",
+        "username": "wce1333",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

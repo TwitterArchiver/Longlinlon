@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2132987375295037813",
+    "created_at": "2026-12-15T23:53:13.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T00:53:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132987375295037813"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Furinanatw/sta…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/Furinanatw/status/2127726910939746647",
+          "start": 3,
+          "url": "https://t.co/kYJnnJGol9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132987375295037813",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127726910939746647",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "文明 https://t.co/kYJnnJGol9"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17666,
+        "height": 1920,
+        "media_key": "13_2127720728552157184",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127720728552157184/img/mAo3Dm-eOpSqmvB9.jpg",
+        "public_metrics": {
+          "view_count": 456813
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127720728552157184/vid/avc1/720x1280/D1CTCnRjJ_pv8XNm.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127720728552157184/vid/avc1/1080x1920/toTpx5CA5hR3A-Yi.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127720728552157184/vid/avc1/320x568/3Om4rhV4MWWRAPLU.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127720728552157184/vid/avc1/480x852/iEOCuqeERM6I8sop.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127720728552157184/pl/ofl4V_y6kxYl4nHm.m3u8?v=cfc"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2132987375295037813",
+        "created_at": "2026-12-15T23:53:13.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T00:53:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132987375295037813"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Furinanatw/sta…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/Furinanatw/status/2127726910939746647",
+              "start": 3,
+              "url": "https://t.co/kYJnnJGol9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132987375295037813",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127726910939746647",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "文明 https://t.co/kYJnnJGol9"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127720728552157184"
+          ]
+        },
+        "author_id": "1637395614055952384",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127726910939746647",
+        "created_at": "2026-12-01T11:30:01.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T12:30:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127726910939746647"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/W6VSebH0XG",
+              "end": 101,
+              "expanded_url": "https://x.com/Furinanatw/status/2127726910939746647/video/1",
+              "media_key": "13_2127720728552157184",
+              "start": 78,
+              "url": "https://t.co/W6VSebH0XG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127726910939746647",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127720728552157184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 415,
+          "impression_count": 889947,
+          "like_count": 1967,
+          "quote_count": 42,
+          "reply_count": 255,
+          "retweet_count": 256
+        },
+        "reply_settings": "everyone",
+        "text": "中国吉林，两伙人撸串时因上厕所排队等待时间过长，发生群体斗殴事件！\n\n竟然端起滚烫的汤料泼向对方！\n\n何时重返文明？这是tm的串吃的不香要抢厕所吃翔吗？💩 https://t.co/W6VSebH0XG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132987375295037813",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1901,
+          "following_count": 2519,
+          "like_count": 207581,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15459
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-19T10:09:17.000Z",
+        "description": "专业梗图制作20年。",
+        "id": "1637395614055952384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132958200840491341",
+        "name": "芙宁娜娜💙(2号）",
+        "pinned_tweet_id": "2122887517620048305",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1637395614055952384/1787821976",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034353403413815296/jobxBFGx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18835,
+          "following_count": 515,
+          "like_count": 1914,
+          "listed_count": 58,
+          "media_count": 1468,
+          "tweet_count": 1652
+        },
+        "url": "",
+        "username": "Furinanatw",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

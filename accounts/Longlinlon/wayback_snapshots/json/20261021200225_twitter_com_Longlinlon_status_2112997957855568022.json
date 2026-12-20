@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2073217474938712136",
+    "created_at": "2026-10-21T20:02:25.000Z",
+    "display_text_range": [
+      9,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T21:02:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112997957855568022"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1282613627866935298",
+          "start": 0,
+          "username": "Sabyda1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112997957855568022",
+    "in_reply_to_user_id": "1282613627866935298",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112993160414842982",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sabyda1 对啊，其实绝大多数人都是普通的会犯错的人，而那些天生足够独特的人其实完全不需要标榜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2073217474938712136",
+        "created_at": "2026-10-21T20:02:25.000Z",
+        "display_text_range": [
+          9,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T21:02:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112997957855568022"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1282613627866935298",
+              "start": 0,
+              "username": "Sabyda1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112997957855568022",
+        "in_reply_to_user_id": "1282613627866935298",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112993160414842982",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sabyda1 对啊，其实绝大多数人都是普通的会犯错的人，而那些天生足够独特的人其实完全不需要标榜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1282613627866935298",
+        "conversation_id": "2073217474938712136",
+        "created_at": "2026-10-21T19:43:21.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T20:43:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112993160414842982"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1596416860752207872",
+              "start": 0,
+              "username": "Longlinlon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112993160414842982",
+        "in_reply_to_user_id": "1596416860752207872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2073217474938712136",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Longlinlon 喜欢标榜自己的独特"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2112997957855568022",
+        "name": "loud爱偷冠军-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1893,
+          "following_count": 2475,
+          "like_count": 204690,
+          "listed_count": 7,
+          "media_count": 1413,
+          "tweet_count": 15058
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-13T09:51:42.000Z",
+        "description": "",
+        "id": "1282613627866935298",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112997900188062138",
+        "name": "Sabyda",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1282615527471329280/rjEbq8Ae_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 79,
+          "like_count": 1725,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 133
+        },
+        "url": "",
+        "username": "Sabyda1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

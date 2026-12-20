@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132333076235841536"
+      ],
+      "media_source_tweet_id": [
+        "2132333420873412968"
+      ]
+    },
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2132480276572094830",
+    "created_at": "2026-12-14T14:18:12.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T15:18:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132480276572094830"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1365942725703426048",
+          "start": 3,
+          "username": "naiwa1357"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0JVRb8XU7Y",
+          "end": 63,
+          "expanded_url": "https://x.com/naiwa1357/status/2132333420873412968/video/1",
+          "media_key": "13_2132333076235841536",
+          "start": 40,
+          "url": "https://t.co/0JVRb8XU7Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132480276572094830",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2132333076235841536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 82
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132333420873412968",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @naiwa1357: GPT6.3Astra超新星爆发，一兆只奶蛙大笑 https://t.co/0JVRb8XU7Y"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21013,
+        "height": 720,
+        "media_key": "13_2132333076235841536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132333076235841536/img/nBcqIkArKeWZGgmJ.jpg",
+        "public_metrics": {
+          "view_count": 62017
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132333076235841536/vid/avc1/480x270/_qKygTH_df6wgHwP.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132333076235841536/vid/avc1/640x360/w99m-vlVXDMhpYMq.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132333076235841536/vid/avc1/1280x720/6tkLC_KGISbu2AVk.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132333076235841536/pl/f4osGIYHFlO1Ynar.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132333076235841536"
+          ],
+          "media_source_tweet_id": [
+            "2132333420873412968"
+          ]
+        },
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132480276572094830",
+        "created_at": "2026-12-14T14:18:12.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T15:18:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132480276572094830"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1365942725703426048",
+              "start": 3,
+              "username": "naiwa1357"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0JVRb8XU7Y",
+              "end": 63,
+              "expanded_url": "https://x.com/naiwa1357/status/2132333420873412968/video/1",
+              "media_key": "13_2132333076235841536",
+              "start": 40,
+              "url": "https://t.co/0JVRb8XU7Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132480276572094830",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2132333076235841536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132333420873412968",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @naiwa1357: GPT6.3Astra超新星爆发，一兆只奶蛙大笑 https://t.co/0JVRb8XU7Y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132333076235841536"
+          ]
+        },
+        "author_id": "1365942725703426048",
+        "conversation_id": "2132333420873412968",
+        "created_at": "2026-12-14T04:34:39.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T05:34:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132333420873412968"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0JVRb8XU7Y",
+              "end": 48,
+              "expanded_url": "https://x.com/naiwa1357/status/2132333420873412968/video/1",
+              "media_key": "13_2132333076235841536",
+              "start": 25,
+              "url": "https://t.co/0JVRb8XU7Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132333420873412968",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2132333076235841536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 133,
+          "impression_count": 149019,
+          "like_count": 1930,
+          "quote_count": 16,
+          "reply_count": 120,
+          "retweet_count": 82
+        },
+        "reply_settings": "everyone",
+        "text": "GPT6.3Astra超新星爆发，一兆只奶蛙大笑 https://t.co/0JVRb8XU7Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132480276572094830",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130352731189809152/kzd7KPJj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1898,
+          "following_count": 2507,
+          "like_count": 207086,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15414
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-28T08:31:47.000Z",
+        "description": "人民的奶蛙QQQB | Crypto💰 | Web3🌐",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/naiwa_cool",
+                "end": 23,
+                "expanded_url": "https://t.me/naiwa_cool",
+                "start": 0,
+                "url": "https://t.co/85qNPpm3Qs"
+              }
+            ]
+          }
+        },
+        "id": "1365942725703426048",
+        "is_identity_verified": false,
+        "location": "奶国",
+        "most_recent_tweet_id": "2132473977582858532",
+        "name": "奶家军",
+        "pinned_tweet_id": "2130660812935352699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1365942725703426048/1794414342",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131969175988097025/JI1ix75k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2480,
+          "following_count": 3000,
+          "like_count": 21968,
+          "listed_count": 20,
+          "media_count": 3641,
+          "tweet_count": 9763
+        },
+        "url": "https://t.co/85qNPpm3Qs",
+        "username": "naiwa1357",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

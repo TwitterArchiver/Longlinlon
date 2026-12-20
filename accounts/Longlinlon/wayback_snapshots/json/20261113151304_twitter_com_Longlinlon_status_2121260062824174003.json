@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120875421306884096",
+        "3_2120875421269184513"
+      ],
+      "media_source_tweet_id": [
+        "2120875427791261773",
+        "2120875427791261773"
+      ]
+    },
+    "author_id": "1596416860752207872",
+    "conversation_id": "2121260062824174003",
+    "created_at": "2026-11-13T15:13:04.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T16:13:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121260062824174003"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2107842580356685824",
+          "start": 3,
+          "username": "atm_kairobi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AR6DjxCpNh",
+          "end": 59,
+          "expanded_url": "https://x.com/atm_kairobi/status/2120875427791261773/photo/1",
+          "media_key": "3_2120875421306884096",
+          "start": 36,
+          "url": "https://t.co/AR6DjxCpNh"
+        },
+        {
+          "display_url": "pic.x.com/AR6DjxCpNh",
+          "end": 59,
+          "expanded_url": "https://x.com/atm_kairobi/status/2120875427791261773/photo/2",
+          "media_key": "3_2120875421269184513",
+          "start": 36,
+          "url": "https://t.co/AR6DjxCpNh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121260062824174003",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120875421306884096"
+      },
+      {
+        "media_key": "3_2120875421269184513"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 184
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120875427791261773",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @atm_kairobi: 𝙏𝙧𝙖𝙘𝙮 𝙍𝙚𝙯𝙣𝙞𝙠『蛾の妖精』 https://t.co/AR6DjxCpNh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120875421306884096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7c9XPakAALbA5.jpg",
+        "width": 1300
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120875421269184513",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7c9XGbUAE8SC2.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120875421306884096",
+            "3_2120875421269184513"
+          ],
+          "media_source_tweet_id": [
+            "2120875427791261773",
+            "2120875427791261773"
+          ]
+        },
+        "author_id": "1596416860752207872",
+        "conversation_id": "2121260062824174003",
+        "created_at": "2026-11-13T15:13:04.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:13:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121260062824174003"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2107842580356685824",
+              "start": 3,
+              "username": "atm_kairobi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AR6DjxCpNh",
+              "end": 59,
+              "expanded_url": "https://x.com/atm_kairobi/status/2120875427791261773/photo/1",
+              "media_key": "3_2120875421306884096",
+              "start": 36,
+              "url": "https://t.co/AR6DjxCpNh"
+            },
+            {
+              "display_url": "pic.x.com/AR6DjxCpNh",
+              "end": 59,
+              "expanded_url": "https://x.com/atm_kairobi/status/2120875427791261773/photo/2",
+              "media_key": "3_2120875421269184513",
+              "start": 36,
+              "url": "https://t.co/AR6DjxCpNh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121260062824174003",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120875421306884096"
+          },
+          {
+            "media_key": "3_2120875421269184513"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 184
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120875427791261773",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @atm_kairobi: 𝙏𝙧𝙖𝙘𝙮 𝙍𝙚𝙯𝙣𝙞𝙠『蛾の妖精』 https://t.co/AR6DjxCpNh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120875421306884096",
+            "3_2120875421269184513"
+          ]
+        },
+        "author_id": "2107842580356685824",
+        "conversation_id": "2120875427791261773",
+        "created_at": "2026-11-12T13:44:40.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:44:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120875427791261773"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AR6DjxCpNh",
+              "end": 42,
+              "expanded_url": "https://x.com/atm_kairobi/status/2120875427791261773/photo/1",
+              "media_key": "3_2120875421306884096",
+              "start": 19,
+              "url": "https://t.co/AR6DjxCpNh"
+            },
+            {
+              "display_url": "pic.x.com/AR6DjxCpNh",
+              "end": 42,
+              "expanded_url": "https://x.com/atm_kairobi/status/2120875427791261773/photo/2",
+              "media_key": "3_2120875421269184513",
+              "start": 19,
+              "url": "https://t.co/AR6DjxCpNh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120875427791261773",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120875421306884096"
+          },
+          {
+            "media_key": "3_2120875421269184513"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 9617,
+          "like_count": 1084,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 184
+        },
+        "reply_settings": "everyone",
+        "text": "𝙏𝙧𝙖𝙘𝙮 𝙍𝙚𝙯𝙣𝙞𝙠『蛾の妖精』 https://t.co/AR6DjxCpNh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2121260062824174003",
+        "name": "露娜-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 2484,
+          "like_count": 206114,
+          "listed_count": 7,
+          "media_count": 1418,
+          "tweet_count": 15156
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T14:37:20.000Z",
+        "description": "かわいい二次創作・一次創作イラストを描きますᝰ✍🏻\n𝑺𝒌𝒆𝒃▶ https://t.co/3OUOwa843G\n神童 𝐁 (2026 10/26)",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@atm_kairobi",
+                "end": 55,
+                "expanded_url": "https://skeb.jp/@atm_kairobi",
+                "start": 32,
+                "url": "https://t.co/3OUOwa843G"
+              }
+            ]
+          }
+        },
+        "id": "2107842580356685824",
+        "is_identity_verified": false,
+        "location": "カイロビの🏧",
+        "most_recent_tweet_id": "2121231622402097266",
+        "name": "えすぴ",
+        "pinned_tweet_id": "2121206372377534648",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107842580356685824/1794568766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120899555101450240/xzCjXUbB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 508,
+          "following_count": 24,
+          "like_count": 980,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 546
+        },
+        "url": "",
+        "username": "atm_kairobi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

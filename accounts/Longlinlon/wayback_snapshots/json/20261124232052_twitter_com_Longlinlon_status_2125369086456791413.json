@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2125076946207850908",
+    "created_at": "2026-11-24T23:20:52.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T00:20:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125369086456791413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1529876752251490310",
+          "start": 0,
+          "username": "HonorOfKings"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125369086456791413",
+    "in_reply_to_user_id": "1529876752251490310",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125076946207850908",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HonorOfKings 司空震死妈"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 97214,
+        "height": 1080,
+        "media_key": "13_2125060730449997824",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125060730449997824/img/CDBhYGPYDWFt7kWJ.jpg",
+        "public_metrics": {
+          "view_count": 1132
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125060730449997824/vid/avc1/1920x1080/wsCTuicGKphrNVor.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125060730449997824/vid/avc1/640x360/d3qSIg82qVnDcZIr.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125060730449997824/vid/avc1/1280x720/larmz-QF_jBV5OkY.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125060730449997824/pl/dKajlt74UPIWezmx.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125060730449997824/vid/avc1/480x270/_pPM5XGWfddJiGUL.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2125076946207850908",
+        "created_at": "2026-11-24T23:20:52.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T00:20:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125369086456791413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1529876752251490310",
+              "start": 0,
+              "username": "HonorOfKings"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125369086456791413",
+        "in_reply_to_user_id": "1529876752251490310",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125076946207850908",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HonorOfKings 司空震死妈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125060730449997824"
+          ]
+        },
+        "author_id": "1529876752251490310",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1538607121129869313",
+              "name": "Honor of Kings"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197906382529294337",
+              "name": "Competitive games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900552308949006",
+              "name": "MOBAs"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1538607121129869313",
+              "name": "Honor of Kings"
+            }
+          }
+        ],
+        "conversation_id": "2125076946207850908",
+        "created_at": "2026-11-24T04:00:00.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125076946207850908"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 111,
+              "start": 98,
+              "tag": "HonorofKings"
+            },
+            {
+              "end": 116,
+              "start": 112,
+              "tag": "HOK"
+            },
+            {
+              "end": 124,
+              "start": 117,
+              "tag": "Devara"
+            },
+            {
+              "end": 141,
+              "start": 125,
+              "tag": "WishofStability"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7YcUcvhmBH",
+              "end": 165,
+              "expanded_url": "https://x.com/HonorOfKings/status/2125076946207850908/video/1",
+              "media_key": "13_2125060730449997824",
+              "start": 142,
+              "url": "https://t.co/7YcUcvhmBH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125076946207850908",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2125060730449997824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3832,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "🛡️A figure to watch over the land, and a vow to protect the people.\n\nCreated by Player: cleeean1\n\n#HonorofKings #HOK #Devara #WishofStability https://t.co/7YcUcvhmBH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2125369086456791413",
+        "name": "露娜-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 2491,
+          "like_count": 206757,
+          "listed_count": 7,
+          "media_count": 1419,
+          "tweet_count": 15233
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-26T17:27:08.000Z",
+        "description": "Honor of Kings is the world's most-played MOBA with more than 100 million daily players, developed by @TiMiStudios and published by @LevelInfinite.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 114,
+                "start": 102,
+                "username": "TiMiStudios"
+              },
+              {
+                "end": 146,
+                "start": 132,
+                "username": "LevelInfinite"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/hokglobal",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/hokglobal",
+                "start": 0,
+                "url": "https://t.co/vykJDT9ElV"
+              }
+            ]
+          }
+        },
+        "id": "1529876752251490310",
+        "is_identity_verified": false,
+        "location": "Hero's Gorge",
+        "most_recent_tweet_id": "2125167541307998570",
+        "name": "Honor of Kings",
+        "pinned_tweet_id": "2122532680462188573",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1529876752251490310/1793354309",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907254269654548480/CoYAUUza_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108790,
+          "following_count": 16,
+          "like_count": 10,
+          "listed_count": 59,
+          "media_count": 3696,
+          "tweet_count": 3843
+        },
+        "url": "https://t.co/vykJDT9ElV",
+        "username": "HonorOfKings",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

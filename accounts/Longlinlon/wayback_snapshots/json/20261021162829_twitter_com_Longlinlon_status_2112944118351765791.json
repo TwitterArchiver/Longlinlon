@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2112571686985875456"
+      ],
+      "media_source_tweet_id": [
+        "2112571696959885623"
+      ]
+    },
+    "author_id": "1596416860752207872",
+    "conversation_id": "2112944118351765791",
+    "created_at": "2026-10-21T16:28:29.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T17:28:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112944118351765791"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "896818622798188548",
+          "start": 3,
+          "username": "Lexnium"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jioWmFIJuo",
+          "end": 103,
+          "expanded_url": "https://x.com/Lexnium/status/2112571696959885623/video/1",
+          "media_key": "13_2112571686985875456",
+          "start": 80,
+          "url": "https://t.co/jioWmFIJuo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112944118351765791",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2112571686985875456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6154
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112571696959885623",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lexnium: Yo queriendo atravesar la pantalla del teléfono para darte un beso https://t.co/jioWmFIJuo"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2310,
+        "height": 538,
+        "media_key": "13_2112571686985875456",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112571686985875456/img/wJsSXYq_M2NKQ0Uf.jpg",
+        "public_metrics": {
+          "view_count": 339517
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112571686985875456/vid/avc1/360x270/RZZkYFtVfc9aTVqa.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112571686985875456/vid/avc1/480x360/YputjBsgqcUx4hH9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112571686985875456/vid/avc1/720x538/DpMQrGRu845LIjJs.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112571686985875456/pl/UVoD9JLgpVG5euSr.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112571686985875456"
+          ],
+          "media_source_tweet_id": [
+            "2112571696959885623"
+          ]
+        },
+        "author_id": "1596416860752207872",
+        "conversation_id": "2112944118351765791",
+        "created_at": "2026-10-21T16:28:29.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T17:28:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112944118351765791"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "896818622798188548",
+              "start": 3,
+              "username": "Lexnium"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jioWmFIJuo",
+              "end": 103,
+              "expanded_url": "https://x.com/Lexnium/status/2112571696959885623/video/1",
+              "media_key": "13_2112571686985875456",
+              "start": 80,
+              "url": "https://t.co/jioWmFIJuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112944118351765791",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2112571686985875456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6154
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112571696959885623",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lexnium: Yo queriendo atravesar la pantalla del teléfono para darte un beso https://t.co/jioWmFIJuo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112571686985875456"
+          ]
+        },
+        "author_id": "896818622798188548",
+        "conversation_id": "2112571696959885623",
+        "created_at": "2026-10-20T15:48:36.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:48:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112571696959885623"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jioWmFIJuo",
+              "end": 90,
+              "expanded_url": "https://x.com/Lexnium/status/2112571696959885623/video/1",
+              "media_key": "13_2112571686985875456",
+              "start": 67,
+              "url": "https://t.co/jioWmFIJuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112571696959885623",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2112571686985875456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5175,
+          "impression_count": 914966,
+          "like_count": 61757,
+          "quote_count": 321,
+          "reply_count": 114,
+          "retweet_count": 6154
+        },
+        "reply_settings": "everyone",
+        "text": "Yo queriendo atravesar la pantalla del teléfono para darte un beso https://t.co/jioWmFIJuo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2112944118351765791",
+        "name": "loud爱偷冠军-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1891,
+          "following_count": 2473,
+          "like_count": 204644,
+          "listed_count": 7,
+          "media_count": 1413,
+          "tweet_count": 15046
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-08-13T19:39:56.000Z",
+        "description": "Amante de los mangos 🥭",
+        "id": "896818622798188548",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112943849274310883",
+        "name": "Lex",
+        "pinned_tweet_id": "2097020162541043725",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/896818622798188548/1787204170",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112602449559060482/1j5vq-Ht_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1178,
+          "following_count": 263,
+          "like_count": 20576,
+          "listed_count": 18,
+          "media_count": 1198,
+          "tweet_count": 24099
+        },
+        "url": "",
+        "username": "Lexnium",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

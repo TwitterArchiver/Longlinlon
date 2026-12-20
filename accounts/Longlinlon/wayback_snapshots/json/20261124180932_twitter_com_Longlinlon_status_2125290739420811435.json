@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2125290739420811435",
+    "created_at": "2026-11-24T18:09:32.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T19:09:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125290739420811435"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bencongyyds/st…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/bencongyyds/status/2125120732833435714",
+          "start": 18,
+          "url": "https://t.co/DFrlNua2I4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125290739420811435",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125120732833435714",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "ai嘉豪和ai做题区最爱点赞的推文 https://t.co/DFrlNua2I4"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2125290739420811435",
+        "created_at": "2026-11-24T18:09:32.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T19:09:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125290739420811435"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bencongyyds/st…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/bencongyyds/status/2125120732833435714",
+              "start": 18,
+              "url": "https://t.co/DFrlNua2I4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125290739420811435",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125120732833435714",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "ai嘉豪和ai做题区最爱点赞的推文 https://t.co/DFrlNua2I4"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1830139999209340929",
+        "conversation_id": "2125120732833435714",
+        "created_at": "2026-11-24T06:54:00.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T07:54:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125120732833435714"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125120732833435714",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 95058,
+          "like_count": 129,
+          "quote_count": 0,
+          "reply_count": 57,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "越想越觉得不对劲：\n\n一个本地大模型，全部家当就几十个 G，断网照样满血运行。天上的星星、地上的国家、代码、数学，问啥它都接得上。\n\n可人类从甲骨文一路写到今天，几千年的学问加起来，难道就值这点容量？我手机里一个游戏都比它大。\n\n这不科学啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2125290739420811435",
+        "name": "露娜-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 2490,
+          "like_count": 206660,
+          "listed_count": 7,
+          "media_count": 1419,
+          "tweet_count": 15221
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-01T07:06:12.000Z",
+        "description": "AI 实测 | 薅羊毛 | 科技吃瓜 | 生活吐槽 | 浇友日常",
+        "id": "1830139999209340929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125200687403536844",
+        "name": "王本聪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1830139999209340929/1792039456",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095689655345889280/7MU272Hp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4079,
+          "following_count": 3755,
+          "like_count": 7223,
+          "listed_count": 5,
+          "media_count": 252,
+          "tweet_count": 7273
+        },
+        "url": "",
+        "username": "bencongyyds",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2129498651114512618",
+    "created_at": "2026-12-06T08:50:17.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T09:50:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129498651114512618"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/shiny21875/sta…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/shiny21875/status/2129252611434172734",
+          "start": 13,
+          "url": "https://t.co/oRAPmz8uFX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129498651114512618",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129252611434172734",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "李信vs西施 你们知道吗 https://t.co/oRAPmz8uFX"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2129498651114512618",
+        "created_at": "2026-12-06T08:50:17.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:50:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129498651114512618"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shiny21875/sta…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/shiny21875/status/2129252611434172734",
+              "start": 13,
+              "url": "https://t.co/oRAPmz8uFX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129498651114512618",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129252611434172734",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "李信vs西施 你们知道吗 https://t.co/oRAPmz8uFX"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1862173792275185664",
+        "conversation_id": "2129175597960118350",
+        "created_at": "2026-12-05T16:32:36.000Z",
+        "display_text_range": [
+          13,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T17:32:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129252611434172734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1432351612182229001",
+              "start": 0,
+              "username": "Merlyn_Void"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129252611434172734",
+        "in_reply_to_user_id": "1432351612182229001",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 24022,
+          "like_count": 176,
+          "quote_count": 3,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129175597960118350",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Merlyn_Void 额，有没有那种早期人设是乡村少女，成名后烂交了20多个男的，歌词内容是羞辱前任的美国金发女歌手推荐…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2129498651114512618",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1897,
+          "following_count": 2500,
+          "like_count": 207215,
+          "listed_count": 7,
+          "media_count": 1427,
+          "tweet_count": 15326
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-28T16:37:01.000Z",
+        "description": "",
+        "id": "1862173792275185664",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129438976641761404",
+        "name": "Komm, susser Tod",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102728390700859392/-b7ctnxH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 87,
+          "like_count": 1412,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 435
+        },
+        "url": "",
+        "username": "shiny21875",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-30T14:37:00.000Z",
+        "description": "是一个enby（非二元）泛性恋🩷💛🩵\n顺直打钱可扰\n喜欢的动物是信天翁\n@Merlyn27781069",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 36,
+                "username": "Merlyn27781069"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/merlyn95513",
+                "end": 23,
+                "expanded_url": "https://ngl.link/merlyn95513",
+                "start": 0,
+                "url": "https://t.co/awjtFHpyMY"
+              }
+            ]
+          }
+        },
+        "id": "1432351612182229001",
+        "is_identity_verified": false,
+        "location": "🚪520/1314",
+        "most_recent_tweet_id": "2129471782960656749",
+        "name": "黄徵灏",
+        "pinned_tweet_id": "2049105797842665732",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1432351612182229001/1793891402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2002420892949983232/XXFwiCyy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26252,
+          "following_count": 301,
+          "like_count": 19462,
+          "listed_count": 49,
+          "media_count": 357,
+          "tweet_count": 6380
+        },
+        "url": "https://t.co/awjtFHpyMY",
+        "username": "Merlyn_Void",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

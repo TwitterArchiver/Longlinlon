@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2118057886815576525",
+    "created_at": "2026-11-04T19:08:46.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T20:08:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118057886815576525"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/pratikdunya/st…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/pratikdunya/status/2117949984750366891",
+          "start": 10,
+          "url": "https://t.co/ZKL9ivuqLl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118057886815576525",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117949984750366891",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "光头强，不准砍树😡 https://t.co/ZKL9ivuqLl"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 65728,
+        "height": 668,
+        "media_key": "13_2117779999751090176",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117779999751090176/img/vl_HicHYjJYqRd0r.jpg",
+        "public_metrics": {
+          "view_count": 643928
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117779999751090176/vid/avc1/320x320/TOSPjB2dE4F7ZhOe.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117779999751090176/vid/avc1/540x540/EMA36kpVx1n1A1py.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117779999751090176/vid/avc1/668x668/8Z8Z0Aex4so1HUlV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117779999751090176/pl/dbsRjpcx4rurmkjM.m3u8"
+          }
+        ],
+        "width": 668
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2118057886815576525",
+        "created_at": "2026-11-04T19:08:46.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T20:08:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118057886815576525"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/pratikdunya/st…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/pratikdunya/status/2117949984750366891",
+              "start": 10,
+              "url": "https://t.co/ZKL9ivuqLl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118057886815576525",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117949984750366891",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "光头强，不准砍树😡 https://t.co/ZKL9ivuqLl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117779999751090176"
+          ]
+        },
+        "author_id": "1222530804749869061",
+        "conversation_id": "2117949984750366891",
+        "created_at": "2026-11-04T12:00:00.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117949984750366891"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HxJhfr1rEt",
+              "end": 82,
+              "expanded_url": "https://x.com/pratikdunya/status/2117949984750366891/video/1",
+              "media_key": "13_2117779999751090176",
+              "start": 59,
+              "url": "https://t.co/HxJhfr1rEt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117949984750366891",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2117779999751090176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 692,
+          "impression_count": 1102778,
+          "like_count": 5460,
+          "quote_count": 15,
+          "reply_count": 150,
+          "retweet_count": 183
+        },
+        "reply_settings": "everyone",
+        "text": "Bu kadar profesyonel bir ağaç kesimini ilk defa görüyorum. https://t.co/HxJhfr1rEt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2118057886815576525",
+        "name": "loud爱偷冠军-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1895,
+          "following_count": 2479,
+          "like_count": 205552,
+          "listed_count": 7,
+          "media_count": 1416,
+          "tweet_count": 15124
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-29T14:44:04.000Z",
+        "description": "Gündelik hayatı kolaylaştıran pratik fikirler ve ipuçları. Hızlı, etkili, faydalı! 🤌🏻 Bildirimleri açınız. 🔔 Reklam ve İşbirliği için DM 📩",
+        "id": "1222530804749869061",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118047246566531498",
+        "name": "Pratik Dünya",
+        "pinned_tweet_id": "2116817535379046881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1222530804749869061/1712448511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1627962773723398150/rjichnSY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343707,
+          "following_count": 26,
+          "like_count": 72599,
+          "listed_count": 2057,
+          "media_count": 8859,
+          "tweet_count": 9374
+        },
+        "url": "",
+        "username": "pratikdunya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2126784864972333217",
+    "created_at": "2026-11-28T21:06:40.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T22:06:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126784864972333217"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/YuzukiAoba0731…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/YuzukiAoba0731/status/2126656180030521704",
+          "start": 11,
+          "url": "https://t.co/ClBbFlygbW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126784864972333217",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126656180030521704",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "所有人都来看蛋仔生蛋 https://t.co/ClBbFlygbW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 47158,
+        "height": 588,
+        "media_key": "13_2126652140911501312",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126652140911501312/img/dZe7SJISgmAickXv.jpg",
+        "public_metrics": {
+          "view_count": 102763
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126652140911501312/vid/avc1/586x270/XbDJV3-6R-tx4ojp.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126652140911501312/vid/avc1/782x360/9x9qfe0TXcO7_bBB.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126652140911501312/vid/avc1/1280x588/22v3jHjmlTkbK0vq.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126652140911501312/pl/Z17J1eSUN6IpRUEq.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2126784864972333217",
+        "created_at": "2026-11-28T21:06:40.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T22:06:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126784864972333217"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/YuzukiAoba0731…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/YuzukiAoba0731/status/2126656180030521704",
+              "start": 11,
+              "url": "https://t.co/ClBbFlygbW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126784864972333217",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126656180030521704",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "所有人都来看蛋仔生蛋 https://t.co/ClBbFlygbW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126652140911501312"
+          ]
+        },
+        "author_id": "2125932842614185984",
+        "conversation_id": "2126656180030521704",
+        "created_at": "2026-11-28T12:35:19.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:35:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126656180030521704"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "蛋仔派对"
+            },
+            {
+              "end": 11,
+              "start": 6,
+              "tag": "无畏契约"
+            },
+            {
+              "end": 15,
+              "start": 12,
+              "tag": "甜双"
+            },
+            {
+              "end": 19,
+              "start": 16,
+              "tag": "黄双"
+            },
+            {
+              "end": 23,
+              "start": 20,
+              "tag": "小狗"
+            },
+            {
+              "end": 27,
+              "start": 24,
+              "tag": "kp"
+            },
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "bl"
+            },
+            {
+              "end": 36,
+              "start": 33,
+              "tag": "gl"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "gb"
+            },
+            {
+              "end": 44,
+              "start": 41,
+              "tag": "4i"
+            },
+            {
+              "end": 48,
+              "start": 45,
+              "tag": "0m"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3dbFEwjN9n",
+              "end": 93,
+              "expanded_url": "https://x.com/YuzukiAoba0731/status/2126656180030521704/video/1",
+              "media_key": "13_2126652140911501312",
+              "start": 70,
+              "url": "https://t.co/3dbFEwjN9n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126656180030521704",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126652140911501312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 271,
+          "impression_count": 216493,
+          "like_count": 908,
+          "quote_count": 160,
+          "reply_count": 412,
+          "retweet_count": 83
+        },
+        "reply_settings": "everyone",
+        "text": "#蛋仔派对 #无畏契约 #甜双 #黄双 #小狗 #kp  #bl #gl #gb #4i #0m \n好喜欢给主人舔….被主人抓头发着操…. https://t.co/3dbFEwjN9n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2126784864972333217",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1892,
+          "following_count": 2488,
+          "like_count": 206870,
+          "listed_count": 7,
+          "media_count": 1421,
+          "tweet_count": 15255
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-26T12:41:57.000Z",
+        "description": "@YuzukiAoba0731 is temporarily unavailable because it violates the X Hateful Profile policy.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Hateful Profile",
+                "end": 84,
+                "expanded_url": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy",
+                "start": 69,
+                "url": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy"
+              }
+            ]
+          }
+        },
+        "id": "2125932842614185984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126689804884844550",
+        "name": "",
+        "pinned_tweet_id": "2126589383315009769",
+        "profile_banner_url": "",
+        "profile_image_url": "",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91,
+          "following_count": 36,
+          "like_count": 125,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 32
+        },
+        "username": "YuzukiAoba0731",
+        "verified": false,
+        "verified_type": "none",
+        "withheld": {
+          "scope": "user"
+        }
+      }
+    ]
+  }
+}

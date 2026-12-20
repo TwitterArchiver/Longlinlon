@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2128156206015615087",
+    "created_at": "2026-12-02T15:55:53.000Z",
+    "display_text_range": [
+      0,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T16:55:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128156206015615087"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1984311976831696900",
+          "start": 3,
+          "username": "hangzichu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128156206015615087",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128097100265394600",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hangzichu: 我好想哭啊没人和我网易云一起听 英雄联盟没人和我双排steam没人想陪我玩恐怖 游戏 kook也没人和我共享都说喜欢社交 孤儿真出现了又无人在意了睡醒有信息的 手机哪里买全世界又在孤立我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2128156206015615087",
+        "created_at": "2026-12-02T15:55:53.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:55:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128156206015615087"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1984311976831696900",
+              "start": 3,
+              "username": "hangzichu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128156206015615087",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128097100265394600",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hangzichu: 我好想哭啊没人和我网易云一起听 英雄联盟没人和我双排steam没人想陪我玩恐怖 游戏 kook也没人和我共享都说喜欢社交 孤儿真出现了又无人在意了睡醒有信息的 手机哪里买全世界又在孤立我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1984311976831696900",
+        "conversation_id": "2128097100265394600",
+        "created_at": "2026-12-02T12:01:01.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:01:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128097100265394600"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128097100265394600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 5331,
+          "like_count": 64,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我好想哭啊没人和我网易云一起听 英雄联盟没人和我双排steam没人想陪我玩恐怖 游戏 kook也没人和我共享都说喜欢社交 孤儿真出现了又无人在意了睡醒有信息的 手机哪里买全世界又在孤立我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2128156206015615087",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1894,
+          "following_count": 2490,
+          "like_count": 207211,
+          "listed_count": 7,
+          "media_count": 1422,
+          "tweet_count": 15288
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-31T17:31:24.000Z",
+        "description": "",
+        "id": "1984311976831696900",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128097100265394600",
+        "name": "ni a",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986654389189144576/KRKWa1ky_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 80,
+          "like_count": 700,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 23
+        },
+        "url": "",
+        "username": "hangzichu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

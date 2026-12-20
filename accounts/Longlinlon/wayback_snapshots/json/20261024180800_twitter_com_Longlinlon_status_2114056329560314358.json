@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2114056329560314358",
+    "created_at": "2026-10-24T18:08:00.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T19:08:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114056329560314358"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/feng_ye_4/stat…",
+          "end": 76,
+          "expanded_url": "https://twitter.com/feng_ye_4/status/2113809596389511600",
+          "start": 53,
+          "url": "https://t.co/MN0zHQfzfE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114056329560314358",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113809596389511600",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "不需要任何贡献，大部分笔电男大和网感女大都是蠢货，唯一区别就是笔电男大会去b战各种视频评论区当乞丐求别人 https://t.co/MN0zHQfzfE"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2114056329560314358",
+        "created_at": "2026-10-24T18:08:00.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T19:08:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114056329560314358"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/feng_ye_4/stat…",
+              "end": 76,
+              "expanded_url": "https://twitter.com/feng_ye_4/status/2113809596389511600",
+              "start": 53,
+              "url": "https://t.co/MN0zHQfzfE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114056329560314358",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113809596389511600",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不需要任何贡献，大部分笔电男大和网感女大都是蠢货，唯一区别就是笔电男大会去b战各种视频评论区当乞丐求别人 https://t.co/MN0zHQfzfE"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090714801030967296",
+        "conversation_id": "2113643490546765899",
+        "created_at": "2026-10-24T01:47:35.000Z",
+        "display_text_range": [
+          12,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T02:47:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113809596389511600"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1596416860752207872",
+              "start": 0,
+              "username": "Longlinlon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113809596389511600",
+        "in_reply_to_user_id": "1596416860752207872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2531,
+          "like_count": 124,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113643490546765899",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Longlinlon 你这个帖子刚好印证了之前很多人在讨论的一个点。那就是到底哪个群体才是对开源社区毫无贡献的群体，答案显而易见，某个群体只用免费模型，且从来没有贡献过任何代码。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2114056329560314358",
+        "name": "loud爱偷冠军-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1895,
+          "following_count": 2472,
+          "like_count": 204764,
+          "listed_count": 7,
+          "media_count": 1415,
+          "tweet_count": 15077
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T08:17:43.000Z",
+        "description": "",
+        "id": "2090714801030967296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113915406150934609",
+        "name": "feng",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112737224492212224/082YhEof_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 2,
+          "like_count": 31,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 48
+        },
+        "url": "",
+        "username": "feng_ye_4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

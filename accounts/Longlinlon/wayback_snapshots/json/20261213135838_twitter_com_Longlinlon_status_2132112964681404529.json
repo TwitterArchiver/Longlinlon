@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2132087587103797327",
+    "created_at": "2026-12-13T13:58:38.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T14:58:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132112964681404529"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1205748134892032000",
+          "start": 0,
+          "username": "Liquid_Pomelo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132112964681404529",
+    "in_reply_to_user_id": "1205748134892032000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132087587103797327",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Liquid_Pomelo 太带派了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2132087587103797327",
+        "created_at": "2026-12-13T13:58:38.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T14:58:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132112964681404529"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1205748134892032000",
+              "start": 0,
+              "username": "Liquid_Pomelo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132112964681404529",
+        "in_reply_to_user_id": "1205748134892032000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132087587103797327",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Liquid_Pomelo 太带派了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1205748134892032000",
+        "conversation_id": "2132087587103797327",
+        "created_at": "2026-12-13T12:17:47.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T13:17:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132087587103797327"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/longlinlon/sta…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/longlinlon/status/2132030483634766101",
+              "start": 15,
+              "url": "https://t.co/PJKayZI80j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132087587103797327",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 970,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132030483634766101",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有谁要和我上床吗，我唱这个💅 https://t.co/PJKayZI80j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132112964681404529",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130352731189809152/kzd7KPJj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1894,
+          "following_count": 2501,
+          "like_count": 206747,
+          "listed_count": 7,
+          "media_count": 1430,
+          "tweet_count": 15396
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-14T07:15:41.000Z",
+        "description": "Queer🌈 可以叫我柚子w 讓世界變得冒犯一點/不適請及時退出 Major in Linguistics, Chinese writings & Philology. 🐺Un seul ou plusieurs loups? in an open relationship. bf @yuzuki_katsuya",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 142,
+                "username": "yuzuki_katsuya"
+              }
+            ]
+          }
+        },
+        "id": "1205748134892032000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132107208334712996",
+        "name": "西柚气泡水",
+        "pinned_tweet_id": "1822914979151925622",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1205748134892032000/1651741879",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1976650947766923264/YzYh7QJh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13274,
+          "following_count": 4863,
+          "like_count": 23990,
+          "listed_count": 17,
+          "media_count": 935,
+          "tweet_count": 6398
+        },
+        "url": "",
+        "username": "Liquid_Pomelo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

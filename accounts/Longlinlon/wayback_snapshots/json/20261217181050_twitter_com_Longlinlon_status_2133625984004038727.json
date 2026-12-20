@@ -1,0 +1,497 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133519819978743808"
+      ],
+      "media_source_tweet_id": [
+        "2133519824005263734"
+      ]
+    },
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1002576732971384832",
+          "name": "Marvel Universe"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1002576732971384832",
+          "name": "Marvel Universe"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2133625984004038727",
+    "created_at": "2026-12-17T18:10:50.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T19:10:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133625984004038727"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1319515069",
+          "start": 3,
+          "username": "marjoriegold13"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wdXerDbHcD",
+          "end": 106,
+          "expanded_url": "https://x.com/marjoriegold13/status/2133519824005263734/photo/1",
+          "media_key": "3_2133519819978743808",
+          "start": 83,
+          "url": "https://t.co/wdXerDbHcD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133625984004038727",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "3_2133519819978743808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5486
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133519824005263734",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @marjoriegold13: Club de papás que dejan a sus hijas por culpa de Steve Rogers: https://t.co/wdXerDbHcD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2133519819978743808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvI-O8WoAACF-5.jpg",
+        "width": 768
+      },
+      {
+        "height": 808,
+        "media_key": "3_2133519819987144705",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvI-O-W0AEe_GN.jpg",
+        "width": 750
+      },
+      {
+        "height": 1499,
+        "media_key": "3_2133519819982983168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvI-O9XUAApNFE.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133519819978743808"
+          ],
+          "media_source_tweet_id": [
+            "2133519824005263734"
+          ]
+        },
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1002576732971384832",
+              "name": "Marvel Universe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1002576732971384832",
+              "name": "Marvel Universe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2133625984004038727",
+        "created_at": "2026-12-17T18:10:50.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T19:10:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133625984004038727"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1319515069",
+              "start": 3,
+              "username": "marjoriegold13"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wdXerDbHcD",
+              "end": 106,
+              "expanded_url": "https://x.com/marjoriegold13/status/2133519824005263734/photo/1",
+              "media_key": "3_2133519819978743808",
+              "start": 83,
+              "url": "https://t.co/wdXerDbHcD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133625984004038727",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2133519819978743808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5486
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133519824005263734",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @marjoriegold13: Club de papás que dejan a sus hijas por culpa de Steve Rogers: https://t.co/wdXerDbHcD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133519819978743808",
+            "3_2133519819987144705",
+            "3_2133519819982983168"
+          ]
+        },
+        "author_id": "1319515069",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1002576732971384832",
+              "name": "Marvel Universe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1002576732971384832",
+              "name": "Marvel Universe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2133519824005263734",
+        "created_at": "2026-12-17T11:08:59.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T12:08:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133519824005263734"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wdXerDbHcD",
+              "end": 86,
+              "expanded_url": "https://x.com/marjoriegold13/status/2133519824005263734/photo/1",
+              "media_key": "3_2133519819978743808",
+              "start": 63,
+              "url": "https://t.co/wdXerDbHcD"
+            },
+            {
+              "display_url": "pic.x.com/wdXerDbHcD",
+              "end": 86,
+              "expanded_url": "https://x.com/marjoriegold13/status/2133519824005263734/photo/2",
+              "media_key": "3_2133519819987144705",
+              "start": 63,
+              "url": "https://t.co/wdXerDbHcD"
+            },
+            {
+              "display_url": "pic.x.com/wdXerDbHcD",
+              "end": 86,
+              "expanded_url": "https://x.com/marjoriegold13/status/2133519824005263734/photo/3",
+              "media_key": "3_2133519819982983168",
+              "start": 63,
+              "url": "https://t.co/wdXerDbHcD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133519824005263734",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2133519819978743808"
+          },
+          {
+            "media_key": "3_2133519819987144705"
+          },
+          {
+            "media_key": "3_2133519819982983168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1369,
+          "impression_count": 279347,
+          "like_count": 36921,
+          "quote_count": 375,
+          "reply_count": 96,
+          "retweet_count": 5486
+        },
+        "reply_settings": "everyone",
+        "text": "Club de papás que dejan a sus hijas por culpa de Steve Rogers: https://t.co/wdXerDbHcD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2133625984004038727",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1899,
+          "following_count": 2523,
+          "like_count": 207944,
+          "listed_count": 7,
+          "media_count": 1432,
+          "tweet_count": 15500
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-04-01T02:30:04.000Z",
+        "description": "⠀✨🌙 | I know better, but you're still around | One single thread of gold tied me to you | She/Her | ✨🌙 Fan Account |",
+        "id": "1319515069",
+        "is_identity_verified": false,
+        "location": "evermore",
+        "most_recent_tweet_id": "2133607441640341849",
+        "name": "Frida | 💚",
+        "pinned_tweet_id": "2133519824005263734",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1319515069/1795450091",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124897765243203584/cCt77YHo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2234,
+          "following_count": 1995,
+          "like_count": 67159,
+          "listed_count": 22,
+          "media_count": 4756,
+          "tweet_count": 26242
+        },
+        "url": "",
+        "username": "marjoriegold13",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

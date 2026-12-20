@@ -1,0 +1,1177 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1486384919177695232",
+          "name": "Ailing Eileen Gu"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1884286926779191296",
+          "name": "DeepSeek"
+        }
+      },
+      {
+        "domain": {
+          "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+          "id": "60",
+          "name": "Athlete"
+        },
+        "entity": {
+          "id": "1486384919177695232",
+          "name": "Ailing Eileen Gu"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile gaming",
+          "id": "847527946864607232",
+          "name": "Mobile gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1105532158465040384",
+          "name": "Identity V"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1538607121129869313",
+          "name": "Honor of Kings"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1105532158465040384",
+          "name": "Identity V"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1197906382529294337",
+          "name": "Competitive games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1486384919177695232",
+          "name": "Ailing Eileen Gu"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491898017464549376",
+          "name": "Multiplayer games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491899016900083712",
+          "name": "Horror games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491899125926821900",
+          "name": "Survival games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491900552308949006",
+          "name": "MOBAs"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1538607121129869313",
+          "name": "Honor of Kings"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2131526935549456758",
+    "created_at": "2026-12-11T23:09:57.000Z",
+    "display_text_range": [
+      0,
+      169
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T00:09:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131526935549456758"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 3,
+          "start": 0,
+          "tag": "治愈"
+        },
+        {
+          "end": 7,
+          "start": 4,
+          "tag": "萌宠"
+        },
+        {
+          "end": 11,
+          "start": 8,
+          "tag": "萌娃"
+        },
+        {
+          "end": 16,
+          "start": 12,
+          "tag": "正能量"
+        },
+        {
+          "end": 20,
+          "start": 17,
+          "tag": "纯爱"
+        },
+        {
+          "end": 24,
+          "start": 21,
+          "tag": "bg"
+        },
+        {
+          "end": 28,
+          "start": 25,
+          "tag": "gb"
+        },
+        {
+          "end": 34,
+          "start": 29,
+          "tag": "iiii"
+        },
+        {
+          "end": 38,
+          "start": 35,
+          "tag": "bl"
+        },
+        {
+          "end": 42,
+          "start": 39,
+          "tag": "gl"
+        },
+        {
+          "end": 48,
+          "start": 43,
+          "tag": "无畏契约"
+        },
+        {
+          "end": 54,
+          "start": 49,
+          "tag": "王者荣耀"
+        },
+        {
+          "end": 60,
+          "start": 55,
+          "tag": "英雄联盟"
+        },
+        {
+          "end": 66,
+          "start": 61,
+          "tag": "第五人格"
+        },
+        {
+          "end": 70,
+          "start": 67,
+          "tag": "光遇"
+        },
+        {
+          "end": 76,
+          "start": 71,
+          "tag": "守望先锋"
+        },
+        {
+          "end": 81,
+          "start": 77,
+          "tag": "谷爱凌"
+        },
+        {
+          "end": 85,
+          "start": 82,
+          "tag": "月经"
+        },
+        {
+          "end": 90,
+          "start": 86,
+          "tag": "跨性别"
+        },
+        {
+          "end": 94,
+          "start": 91,
+          "tag": "AI"
+        },
+        {
+          "end": 99,
+          "start": 95,
+          "tag": "大肥鱼"
+        },
+        {
+          "end": 104,
+          "start": 100,
+          "tag": "鲸鱼娘"
+        },
+        {
+          "end": 114,
+          "start": 105,
+          "tag": "DeepSeek"
+        },
+        {
+          "end": 121,
+          "start": 115,
+          "tag": "弗雷尔卓德"
+        },
+        {
+          "end": 128,
+          "start": 122,
+          "tag": "妈咪贝贝哄"
+        },
+        {
+          "end": 132,
+          "start": 129,
+          "tag": "卡泡"
+        },
+        {
+          "end": 136,
+          "start": 133,
+          "tag": "黄双"
+        },
+        {
+          "end": 141,
+          "start": 137,
+          "tag": "les"
+        },
+        {
+          "end": 146,
+          "start": 142,
+          "tag": "gay"
+        },
+        {
+          "end": 151,
+          "start": 147,
+          "tag": "bio"
+        },
+        {
+          "end": 156,
+          "start": 152,
+          "tag": "习近平"
+        },
+        {
+          "end": 161,
+          "start": 157,
+          "tag": "天安门"
+        },
+        {
+          "end": 165,
+          "start": 162,
+          "tag": "坦克"
+        },
+        {
+          "end": 169,
+          "start": 166,
+          "tag": "六四"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/Yaya_Kane_99/s…",
+          "end": 193,
+          "expanded_url": "https://twitter.com/Yaya_Kane_99/status/2131410174208258279",
+          "start": 170,
+          "url": "https://t.co/kzPNNTPhoZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131526935549456758",
+    "lang": "qht",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131410174208258279",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "#治愈 #萌宠 #萌娃 #正能量 #纯爱 #bg #gb #iiii #bl #gl #无畏契约 #王者荣耀 #英雄联盟 #第五人格 #光遇 #守望先锋 #谷爱凌 #月经 #跨性别 #AI #大肥鱼 #鲸鱼娘 #DeepSeek #弗雷尔卓德 #妈咪贝贝哄 #卡泡 #黄双 #les #gay #bio #习近平 #天安门 #坦克 #六四 https://t.co/kzPNNTPhoZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8000,
+        "height": 850,
+        "media_key": "13_2119209169228124160",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119209169228124160/img/QYuzY-ug16-tfDLQ.jpg",
+        "public_metrics": {
+          "view_count": 80767646
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119209169228124160/vid/avc1/320x568/rRIOprqwMmj6onBT.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119209169228124160/vid/avc1/478x850/GRh91YxUUYiTvqNM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119209169228124160/pl/f-w4Oa8CgYKGy-4J.m3u8"
+          }
+        ],
+        "width": 478
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1486384919177695232",
+              "name": "Ailing Eileen Gu"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1884286926779191296",
+              "name": "DeepSeek"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "id": "1486384919177695232",
+              "name": "Ailing Eileen Gu"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1105532158465040384",
+              "name": "Identity V"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1538607121129869313",
+              "name": "Honor of Kings"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1105532158465040384",
+              "name": "Identity V"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197906382529294337",
+              "name": "Competitive games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1486384919177695232",
+              "name": "Ailing Eileen Gu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899016900083712",
+              "name": "Horror games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899125926821900",
+              "name": "Survival games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900552308949006",
+              "name": "MOBAs"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1538607121129869313",
+              "name": "Honor of Kings"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2131526935549456758",
+        "created_at": "2026-12-11T23:09:57.000Z",
+        "display_text_range": [
+          0,
+          169
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T00:09:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131526935549456758"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "治愈"
+            },
+            {
+              "end": 7,
+              "start": 4,
+              "tag": "萌宠"
+            },
+            {
+              "end": 11,
+              "start": 8,
+              "tag": "萌娃"
+            },
+            {
+              "end": 16,
+              "start": 12,
+              "tag": "正能量"
+            },
+            {
+              "end": 20,
+              "start": 17,
+              "tag": "纯爱"
+            },
+            {
+              "end": 24,
+              "start": 21,
+              "tag": "bg"
+            },
+            {
+              "end": 28,
+              "start": 25,
+              "tag": "gb"
+            },
+            {
+              "end": 34,
+              "start": 29,
+              "tag": "iiii"
+            },
+            {
+              "end": 38,
+              "start": 35,
+              "tag": "bl"
+            },
+            {
+              "end": 42,
+              "start": 39,
+              "tag": "gl"
+            },
+            {
+              "end": 48,
+              "start": 43,
+              "tag": "无畏契约"
+            },
+            {
+              "end": 54,
+              "start": 49,
+              "tag": "王者荣耀"
+            },
+            {
+              "end": 60,
+              "start": 55,
+              "tag": "英雄联盟"
+            },
+            {
+              "end": 66,
+              "start": 61,
+              "tag": "第五人格"
+            },
+            {
+              "end": 70,
+              "start": 67,
+              "tag": "光遇"
+            },
+            {
+              "end": 76,
+              "start": 71,
+              "tag": "守望先锋"
+            },
+            {
+              "end": 81,
+              "start": 77,
+              "tag": "谷爱凌"
+            },
+            {
+              "end": 85,
+              "start": 82,
+              "tag": "月经"
+            },
+            {
+              "end": 90,
+              "start": 86,
+              "tag": "跨性别"
+            },
+            {
+              "end": 94,
+              "start": 91,
+              "tag": "AI"
+            },
+            {
+              "end": 99,
+              "start": 95,
+              "tag": "大肥鱼"
+            },
+            {
+              "end": 104,
+              "start": 100,
+              "tag": "鲸鱼娘"
+            },
+            {
+              "end": 114,
+              "start": 105,
+              "tag": "DeepSeek"
+            },
+            {
+              "end": 121,
+              "start": 115,
+              "tag": "弗雷尔卓德"
+            },
+            {
+              "end": 128,
+              "start": 122,
+              "tag": "妈咪贝贝哄"
+            },
+            {
+              "end": 132,
+              "start": 129,
+              "tag": "卡泡"
+            },
+            {
+              "end": 136,
+              "start": 133,
+              "tag": "黄双"
+            },
+            {
+              "end": 141,
+              "start": 137,
+              "tag": "les"
+            },
+            {
+              "end": 146,
+              "start": 142,
+              "tag": "gay"
+            },
+            {
+              "end": 151,
+              "start": 147,
+              "tag": "bio"
+            },
+            {
+              "end": 156,
+              "start": 152,
+              "tag": "习近平"
+            },
+            {
+              "end": 161,
+              "start": 157,
+              "tag": "天安门"
+            },
+            {
+              "end": 165,
+              "start": 162,
+              "tag": "坦克"
+            },
+            {
+              "end": 169,
+              "start": 166,
+              "tag": "六四"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/Yaya_Kane_99/s…",
+              "end": 193,
+              "expanded_url": "https://twitter.com/Yaya_Kane_99/status/2131410174208258279",
+              "start": 170,
+              "url": "https://t.co/kzPNNTPhoZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131526935549456758",
+        "lang": "qht",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131410174208258279",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#治愈 #萌宠 #萌娃 #正能量 #纯爱 #bg #gb #iiii #bl #gl #无畏契约 #王者荣耀 #英雄联盟 #第五人格 #光遇 #守望先锋 #谷爱凌 #月经 #跨性别 #AI #大肥鱼 #鲸鱼娘 #DeepSeek #弗雷尔卓德 #妈咪贝贝哄 #卡泡 #黄双 #les #gay #bio #习近平 #天安门 #坦克 #六四 https://t.co/kzPNNTPhoZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119209169228124160"
+          ],
+          "media_source_tweet_id": [
+            "2119209200957931989"
+          ]
+        },
+        "author_id": "2062212724038217728",
+        "conversation_id": "2131410174208258279",
+        "created_at": "2026-12-11T15:25:59.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T16:25:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131410174208258279"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Db7qgMIw0j",
+              "end": 77,
+              "expanded_url": "https://x.com/II_AI_0/status/2119209200957931989/video/1",
+              "media_key": "13_2119209169228124160",
+              "start": 54,
+              "url": "https://t.co/Db7qgMIw0j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131410174208258279",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2119209169228124160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 74,
+          "impression_count": 2590160,
+          "like_count": 120,
+          "quote_count": 28,
+          "reply_count": 15,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "J’ai dû regarder 5 fois pour comprendre ce qui s’est. https://t.co/Db7qgMIw0j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2131526935549456758",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130352731189809152/kzd7KPJj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1896,
+          "following_count": 2499,
+          "like_count": 206585,
+          "listed_count": 7,
+          "media_count": 1430,
+          "tweet_count": 15373
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-03T16:42:50.000Z",
+        "description": "Motivation 🧠, Humour 😌, Amour 💘 \n\nDM for notis 🔔",
+        "id": "2062212724038217728",
+        "is_identity_verified": false,
+        "location": "Sénégal",
+        "most_recent_tweet_id": "2131516094477386235",
+        "name": "Yaya Kane At-Tidiani 🇸🇳",
+        "pinned_tweet_id": "2131410174208258279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2062212724038217728/1790454370",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109079757966958592/RwMHx5Zu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3752,
+          "following_count": 3152,
+          "like_count": 37983,
+          "listed_count": 2,
+          "media_count": 736,
+          "tweet_count": 32815
+        },
+        "url": "",
+        "username": "Yaya_Kane_99",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

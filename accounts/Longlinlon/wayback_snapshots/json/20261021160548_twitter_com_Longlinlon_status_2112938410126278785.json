@@ -1,0 +1,196 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2112938410126278785",
+    "created_at": "2026-10-21T16:05:48.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T17:05:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112938410126278785"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Longlinlon/sta…",
+          "end": 49,
+          "expanded_url": "https://twitter.com/Longlinlon/status/2112928778800517461",
+          "start": 26,
+          "url": "https://t.co/rkRCIDDS2S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112938410126278785",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112928778800517461",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "很遗憾的告诉大家，祭司的小公狗要离开我们一段时间了 https://t.co/rkRCIDDS2S"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2112938410126278785",
+        "created_at": "2026-10-21T16:05:48.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T17:05:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112938410126278785"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Longlinlon/sta…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/Longlinlon/status/2112928778800517461",
+              "start": 26,
+              "url": "https://t.co/rkRCIDDS2S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112938410126278785",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112928778800517461",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很遗憾的告诉大家，祭司的小公狗要离开我们一段时间了 https://t.co/rkRCIDDS2S"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2112928778800517461",
+        "created_at": "2026-10-21T15:27:31.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T16:27:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112928778800517461"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/woshijunji2778…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/woshijunji2778/status/2112809953375490433",
+              "start": 5,
+              "url": "https://t.co/WeH3A00AMc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112928778800517461",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 58,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112809953375490433",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "想笑死谁 https://t.co/WeH3A00AMc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2112938410126278785",
+        "name": "loud爱偷冠军-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1890,
+          "following_count": 2473,
+          "like_count": 204610,
+          "listed_count": 7,
+          "media_count": 1413,
+          "tweet_count": 15039
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

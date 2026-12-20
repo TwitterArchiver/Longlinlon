@@ -1,0 +1,540 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1466542113403797505",
+          "name": "Simu Liu"
+        }
+      },
+      {
+        "domain": {
+          "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+          "id": "56",
+          "name": "Actor"
+        },
+        "entity": {
+          "id": "1466542113403797505",
+          "name": "Simu Liu"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Celebrities",
+          "id": "1095352268046495745",
+          "name": "Celebrities"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1466542113403797505",
+          "name": "Simu Liu"
+        }
+      }
+    ],
+    "conversation_id": "2134004264959934596",
+    "created_at": "2026-12-18T19:18:54.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T20:18:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134005503542129065"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "50085192",
+          "start": 0,
+          "username": "SimuLiu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134005503542129065",
+    "in_reply_to_user_id": "50085192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134004264959934596",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SimuLiu 我在北京"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2134004259188523008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ2BkToaQAAgoNh.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2134004259167567872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ2BkTjagAAoxy2.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2134004259163365376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ2BkTiaYAAssBW.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1498,
+        "media_key": "3_2134004259209592833",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ2BkTtbwAEKkcK.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1466542113403797505",
+              "name": "Simu Liu"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "id": "1466542113403797505",
+              "name": "Simu Liu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Celebrities",
+              "id": "1095352268046495745",
+              "name": "Celebrities"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1466542113403797505",
+              "name": "Simu Liu"
+            }
+          }
+        ],
+        "conversation_id": "2134004264959934596",
+        "created_at": "2026-12-18T19:18:54.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T20:18:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134005503542129065"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "50085192",
+              "start": 0,
+              "username": "SimuLiu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134005503542129065",
+        "in_reply_to_user_id": "50085192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134004264959934596",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SimuLiu 我在北京"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134004259188523008",
+            "3_2134004259167567872",
+            "3_2134004259163365376",
+            "3_2134004259209592833"
+          ]
+        },
+        "author_id": "50085192",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1466542113403797505",
+              "name": "Simu Liu"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "id": "1466542113403797505",
+              "name": "Simu Liu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10045326731",
+              "name": "DOOM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10045326731",
+              "name": "DOOM"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Celebrities",
+              "id": "1095352268046495745",
+              "name": "Celebrities"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1466542113403797505",
+              "name": "Simu Liu"
+            }
+          }
+        ],
+        "conversation_id": "2134004264959934596",
+        "created_at": "2026-12-18T19:13:59.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T20:13:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134004264959934596"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/naz4oo8Ezd",
+              "end": 301,
+              "expanded_url": "https://x.com/SimuLiu/status/2134004264959934596/photo/1",
+              "media_key": "3_2134004259188523008",
+              "start": 278,
+              "url": "https://t.co/naz4oo8Ezd"
+            },
+            {
+              "display_url": "pic.x.com/naz4oo8Ezd",
+              "end": 301,
+              "expanded_url": "https://x.com/SimuLiu/status/2134004264959934596/photo/2",
+              "media_key": "3_2134004259167567872",
+              "start": 278,
+              "url": "https://t.co/naz4oo8Ezd"
+            },
+            {
+              "display_url": "pic.x.com/naz4oo8Ezd",
+              "end": 301,
+              "expanded_url": "https://x.com/SimuLiu/status/2134004264959934596/photo/3",
+              "media_key": "3_2134004259163365376",
+              "start": 278,
+              "url": "https://t.co/naz4oo8Ezd"
+            },
+            {
+              "display_url": "pic.x.com/naz4oo8Ezd",
+              "end": 301,
+              "expanded_url": "https://x.com/SimuLiu/status/2134004264959934596/photo/4",
+              "media_key": "3_2134004259209592833",
+              "start": 278,
+              "url": "https://t.co/naz4oo8Ezd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134004264959934596",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2134004259188523008"
+          },
+          {
+            "media_key": "3_2134004259167567872"
+          },
+          {
+            "media_key": "3_2134004259163365376"
+          },
+          {
+            "media_key": "3_2134004259209592833"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "we’ve come to the end of a long road. shooting this movie will go down as one of the greatest joys of my life, but it belongs to you now!\n\nthank you for letting me be a part of your world these past few weeks as we travelled far and wide to herald the coming of doom. who knows what the future holds, but i hope i see you again soon… 👀"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 7036,
+          "like_count": 1031,
+          "quote_count": 6,
+          "reply_count": 60,
+          "retweet_count": 113
+        },
+        "reply_settings": "everyone",
+        "text": "we’ve come to the end of a long road. shooting this movie will go down as one of the greatest joys of my life, but it belongs to you now!\n\nthank you for letting me be a part of your world these past few weeks as we travelled far and wide to herald the coming of doom. who knows https://t.co/naz4oo8Ezd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2134005503542129065",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1901,
+          "following_count": 2524,
+          "like_count": 208214,
+          "listed_count": 7,
+          "media_count": 1436,
+          "tweet_count": 15524
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-06-23T20:06:07.000Z",
+        "description": "DOOM  is coming 12.18.2026",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "eatmila.com",
+                "end": 23,
+                "expanded_url": "http://www.eatmila.com",
+                "start": 0,
+                "url": "https://t.co/qpmFuFkbgT"
+              }
+            ]
+          }
+        },
+        "id": "50085192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134004264959934596",
+        "name": "Simu Liu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/50085192/1794586573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984401018680197120/6Vdb1R6u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1011962,
+          "following_count": 557,
+          "like_count": 80047,
+          "listed_count": 1153,
+          "media_count": 1992,
+          "tweet_count": 12773
+        },
+        "url": "https://t.co/qpmFuFkbgT",
+        "username": "SimuLiu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2129495903971184872",
+    "created_at": "2026-12-06T08:39:22.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T09:39:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129495903971184872"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Nocturnal_voil…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/Nocturnal_voile/status/2109731368163033475",
+          "start": 10,
+          "url": "https://t.co/N6TBOSQHFm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129495903971184872",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109731368163033475",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我笑死了哈哈哈哈哈 https://t.co/N6TBOSQHFm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2129495903971184872",
+        "created_at": "2026-12-06T08:39:22.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T09:39:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129495903971184872"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Nocturnal_voil…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/Nocturnal_voile/status/2109731368163033475",
+              "start": 10,
+              "url": "https://t.co/N6TBOSQHFm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129495903971184872",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109731368163033475",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我笑死了哈哈哈哈哈 https://t.co/N6TBOSQHFm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035714595818708993",
+        "conversation_id": "2109661440546357464",
+        "created_at": "2026-10-12T19:42:09.000Z",
+        "display_text_range": [
+          12,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T20:42:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109731368163033475"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1583841032923279362",
+              "start": 0,
+              "username": "Greedy1700"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109731368163033475",
+        "in_reply_to_user_id": "1583841032923279362",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2706,
+          "like_count": 25,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109727008108564693",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Greedy1700 she is cameraman already"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2129495903971184872",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1897,
+          "following_count": 2500,
+          "like_count": 207194,
+          "listed_count": 7,
+          "media_count": 1427,
+          "tweet_count": 15323
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-22T13:46:28.000Z",
+        "description": "🔞 | Endmins my wives | bottom Endmins only | All x EndminAB 🔁❌❌❌",
+        "id": "2035714595818708993",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129130401801417070",
+        "name": "EmLatte🐧",
+        "pinned_tweet_id": "2046171585678278931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035714595818708993/1774188215",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045912000384151552/dZqO4z2j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10140,
+          "following_count": 8,
+          "like_count": 349,
+          "listed_count": 19,
+          "media_count": 89,
+          "tweet_count": 653
+        },
+        "url": "",
+        "username": "Nocturnal_voile",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-22T15:22:06.000Z",
+        "description": "📊 Gaming • Gacha • News • Updates\n🗡 Arknights Enjoyer • Gacha Story Lore\n🕹 Download ZZZ Here\n↓↓↓↓↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hoyo.link/ZjIiYd6Qw",
+                "end": 23,
+                "expanded_url": "https://hoyo.link/ZjIiYd6Qw",
+                "start": 0,
+                "url": "https://t.co/A7WaraT0pI"
+              }
+            ]
+          }
+        },
+        "id": "1583841032923279362",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129480245527064977",
+        "name": "Greedy",
+        "pinned_tweet_id": "2089043847158632793",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1583841032923279362/1787271789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909232535537844224/lDPdilLf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1310,
+          "following_count": 3051,
+          "like_count": 33976,
+          "listed_count": 1,
+          "media_count": 1146,
+          "tweet_count": 8871
+        },
+        "url": "https://t.co/A7WaraT0pI",
+        "username": "Greedy1700",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

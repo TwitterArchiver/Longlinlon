@@ -1,0 +1,448 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1471629300579241986",
+          "name": "Blender"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1273386679273807873",
+          "name": "3D animation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1471629300579241986",
+          "name": "Blender"
+        }
+      }
+    ],
+    "conversation_id": "2132963329480286390",
+    "created_at": "2026-12-15T22:17:40.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T23:17:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132963329480286390"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Remake___/stat…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/Remake___/status/2132737027045282207",
+          "start": 11,
+          "url": "https://t.co/Ml1rScUtdJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132963329480286390",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132737027045282207",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谁家双向爱女儿😆😆😆 https://t.co/Ml1rScUtdJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1800,
+        "media_key": "3_2132736245516451841",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkAUMmbwAEnMc0.jpg",
+        "width": 3200
+      },
+      {
+        "height": 1800,
+        "media_key": "3_2132736245533143040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkAUMqacAAmVh3.jpg",
+        "width": 3200
+      },
+      {
+        "height": 1800,
+        "media_key": "3_2132736245562589184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkAUMxbwAApYxL.jpg",
+        "width": 3200
+      },
+      {
+        "height": 691,
+        "media_key": "3_2132736245528952832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkAUMpagAAh_XO.jpg",
+        "width": 1187
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1273386679273807873",
+              "name": "3D animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          }
+        ],
+        "conversation_id": "2132963329480286390",
+        "created_at": "2026-12-15T22:17:40.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T23:17:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132963329480286390"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Remake___/stat…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/Remake___/status/2132737027045282207",
+              "start": 11,
+              "url": "https://t.co/Ml1rScUtdJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132963329480286390",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132737027045282207",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谁家双向爱女儿😆😆😆 https://t.co/Ml1rScUtdJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132736245516451841",
+            "3_2132736245533143040",
+            "3_2132736245562589184",
+            "3_2132736245528952832"
+          ]
+        },
+        "author_id": "1710138173106601984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1273386679273807873",
+              "name": "3D animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          }
+        ],
+        "conversation_id": "2132737027045282207",
+        "created_at": "2026-12-15T07:18:26.000Z",
+        "display_text_range": [
+          0,
+          185
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T08:18:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132737027045282207"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FewDsGdqAN",
+              "end": 209,
+              "expanded_url": "https://x.com/Remake___/status/2132737027045282207/photo/1",
+              "media_key": "3_2132736245516451841",
+              "start": 186,
+              "url": "https://t.co/FewDsGdqAN"
+            },
+            {
+              "display_url": "pic.x.com/FewDsGdqAN",
+              "end": 209,
+              "expanded_url": "https://x.com/Remake___/status/2132737027045282207/photo/2",
+              "media_key": "3_2132736245533143040",
+              "start": 186,
+              "url": "https://t.co/FewDsGdqAN"
+            },
+            {
+              "display_url": "pic.x.com/FewDsGdqAN",
+              "end": 209,
+              "expanded_url": "https://x.com/Remake___/status/2132737027045282207/photo/3",
+              "media_key": "3_2132736245562589184",
+              "start": 186,
+              "url": "https://t.co/FewDsGdqAN"
+            },
+            {
+              "display_url": "pic.x.com/FewDsGdqAN",
+              "end": 209,
+              "expanded_url": "https://x.com/Remake___/status/2132737027045282207/photo/4",
+              "media_key": "3_2132736245528952832",
+              "start": 186,
+              "url": "https://t.co/FewDsGdqAN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132737027045282207",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132736245516451841"
+          },
+          {
+            "media_key": "3_2132736245533143040"
+          },
+          {
+            "media_key": "3_2132736245562589184"
+          },
+          {
+            "media_key": "3_2132736245528952832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我做了个 Blender 建模大肥鱼测试\n\n全部 one shot：只发一次提示词，中途没有人工指导。模型可以自己渲染、看图、修改，轮数不限。不用现成模型，也不用 AI 3D 生成，所有几何体都由代码创建。\n\nGPT-6.3 Astra（Extra）\n耗时 21m48s，共 11 轮（采用第 9 轮）\n\nDeepSeek-V4.1-Flash 1214（Max）\n耗时 47m15s，共 14 轮\n\nClaude Fable 5.2（Extra）\n耗时 47m58s，共 30 轮（我的额度😭）\n\n截图是把三个模型放进同一个场景，用同样的灯光和机位渲染的，最后一张是参考图。每个模型只跑了一次，结果有运气成分。\n\n你觉得谁最还原？个人感觉 GPT 在建模方面是最好的，不仅效果好，而且耗时短，额度用的少"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 274,
+          "impression_count": 142639,
+          "like_count": 836,
+          "quote_count": 21,
+          "reply_count": 117,
+          "retweet_count": 56
+        },
+        "reply_settings": "everyone",
+        "text": "我做了个 Blender 建模大肥鱼测试\n\n全部 one shot：只发一次提示词，中途没有人工指导。模型可以自己渲染、看图、修改，轮数不限。不用现成模型，也不用 AI 3D 生成，所有几何体都由代码创建。\n\nGPT-6.3 Astra（Extra）\n耗时 21m48s，共 11 轮（采用第 9 轮）\n\nDeepSeek-V4.1-Flash 1214（Max）\n耗时 https://t.co/FewDsGdqAN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2132963329480286390",
+        "name": "落陨星兔亲妹妹-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132727133172801536/aqNC83ir_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1901,
+          "following_count": 2515,
+          "like_count": 207535,
+          "listed_count": 7,
+          "media_count": 1431,
+          "tweet_count": 15454
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-06T03:41:45.000Z",
+        "description": "每天在推特上分享快乐\nAI 娘生图仙人\n大肥鱼@dafeifish 的主人\n5000fo女装cos大肥鱼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "dafeifish"
+              }
+            ]
+          }
+        },
+        "id": "1710138173106601984",
+        "is_identity_verified": false,
+        "location": "idk",
+        "most_recent_tweet_id": "2132882096628859138",
+        "name": "Eas0n Bot",
+        "pinned_tweet_id": "2114696368883429580",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1710138173106601984/1791737277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105925035492102144/AU8JU7K1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6999,
+          "following_count": 1220,
+          "like_count": 5860,
+          "listed_count": 17,
+          "media_count": 573,
+          "tweet_count": 5023
+        },
+        "url": "",
+        "username": "Remake___",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

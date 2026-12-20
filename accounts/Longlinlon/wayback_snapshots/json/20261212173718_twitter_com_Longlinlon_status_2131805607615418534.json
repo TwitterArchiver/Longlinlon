@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2131805607615418534",
+    "created_at": "2026-12-12T17:37:18.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T18:37:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131805607615418534"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Nina_Nici/stat…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/Nina_Nici/status/2131474441351704893",
+          "start": 11,
+          "url": "https://t.co/zy3nLDdags"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131805607615418534",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131474441351704893",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "who and me https://t.co/zy3nLDdags"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9194,
+        "height": 602,
+        "media_key": "13_2131474391934308352",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131474391934308352/img/PXFlbtH4eRyPtVmQ.jpg",
+        "public_metrics": {
+          "view_count": 13837
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131474391934308352/vid/avc1/482x270/PLUgQ__LtsqYjAMW.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131474391934308352/vid/avc1/644x360/wLPuJB5olufLe853.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131474391934308352/vid/avc1/1078x602/XUcQzekPN7X4YVJO.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131474391934308352/pl/NCTX3RwYAfa647zS.m3u8"
+          }
+        ],
+        "width": 1078
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2131805607615418534",
+        "created_at": "2026-12-12T17:37:18.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T18:37:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131805607615418534"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Nina_Nici/stat…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/Nina_Nici/status/2131474441351704893",
+              "start": 11,
+              "url": "https://t.co/zy3nLDdags"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131805607615418534",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131474441351704893",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "who and me https://t.co/zy3nLDdags"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131474391934308352"
+          ]
+        },
+        "author_id": "597416041",
+        "conversation_id": "2131474441351704893",
+        "created_at": "2026-12-11T19:41:22.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T20:41:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131474441351704893"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FUjGrGCaRG",
+              "end": 34,
+              "expanded_url": "https://x.com/Nina_Nici/status/2131474441351704893/video/1",
+              "media_key": "13_2131474391934308352",
+              "start": 11,
+              "url": "https://t.co/FUjGrGCaRG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131474441351704893",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2131474391934308352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 248,
+          "impression_count": 49443,
+          "like_count": 3349,
+          "quote_count": 35,
+          "reply_count": 19,
+          "retweet_count": 555
+        },
+        "reply_settings": "everyone",
+        "text": "you and me https://t.co/FUjGrGCaRG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2131805607615418534",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130352731189809152/kzd7KPJj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1894,
+          "following_count": 2498,
+          "like_count": 206634,
+          "listed_count": 7,
+          "media_count": 1430,
+          "tweet_count": 15389
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-06-02T13:31:00.000Z",
+        "description": "🐰🩷",
+        "id": "597416041",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131802323009556767",
+        "name": "Nina Nici",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/597416041/1796775816",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129229176343347200/Ou381Zgl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130,
+          "following_count": 61,
+          "like_count": 411,
+          "listed_count": 4,
+          "media_count": 5625,
+          "tweet_count": 7534
+        },
+        "url": "",
+        "username": "Nina_Nici",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

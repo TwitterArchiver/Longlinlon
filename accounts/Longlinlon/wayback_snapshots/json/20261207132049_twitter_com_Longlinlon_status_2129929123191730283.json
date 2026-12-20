@@ -1,0 +1,609 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile gaming",
+          "id": "847527946864607232",
+          "name": "Mobile gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1105532158465040384",
+          "name": "Identity V"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1105532158465040384",
+          "name": "Identity V"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491898017464549376",
+          "name": "Multiplayer games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491899016900083712",
+          "name": "Horror games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491899125926821900",
+          "name": "Survival games"
+        }
+      }
+    ],
+    "conversation_id": "2129929123191730283",
+    "created_at": "2026-12-07T13:20:49.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T14:20:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129929123191730283"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fxyy666/status…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/fxyy666/status/2129642657106526469",
+          "start": 15,
+          "url": "https://t.co/OGEk8KWQ5J"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129929123191730283",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129642657106526469",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "盘点那些降低皮肤持有率的用户 https://t.co/OGEk8KWQ5J"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 971,
+        "media_key": "3_2129642634083971072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY4CsT8aMAAtq9H.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1185,
+        "media_key": "3_2129642647187066880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY4CtEwbkAAW5VY.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1105532158465040384",
+              "name": "Identity V"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1105532158465040384",
+              "name": "Identity V"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899016900083712",
+              "name": "Horror games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899125926821900",
+              "name": "Survival games"
+            }
+          }
+        ],
+        "conversation_id": "2129929123191730283",
+        "created_at": "2026-12-07T13:20:49.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T14:20:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129929123191730283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fxyy666/status…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/fxyy666/status/2129642657106526469",
+              "start": 15,
+              "url": "https://t.co/OGEk8KWQ5J"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129929123191730283",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129642657106526469",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "盘点那些降低皮肤持有率的用户 https://t.co/OGEk8KWQ5J"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129642634083971072",
+            "3_2129642647187066880"
+          ]
+        },
+        "author_id": "2011460761315598337",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1105532158465040384",
+              "name": "Identity V"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1105532158465040384",
+              "name": "Identity V"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899016900083712",
+              "name": "Horror games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899125926821900",
+              "name": "Survival games"
+            }
+          }
+        ],
+        "conversation_id": "2129642657106526469",
+        "created_at": "2026-12-06T18:22:30.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T19:22:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129642657106526469"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 139,
+              "start": 134,
+              "tag": "第五人格"
+            },
+            {
+              "end": 150,
+              "start": 140,
+              "tag": "IdentityV"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/csmV9cS3wU",
+              "end": 174,
+              "expanded_url": "https://x.com/fxyy666/status/2129642657106526469/photo/1",
+              "media_key": "3_2129642634083971072",
+              "start": 151,
+              "url": "https://t.co/csmV9cS3wU"
+            },
+            {
+              "display_url": "pic.x.com/csmV9cS3wU",
+              "end": 174,
+              "expanded_url": "https://x.com/fxyy666/status/2129642657106526469/photo/2",
+              "media_key": "3_2129642647187066880",
+              "start": 151,
+              "url": "https://t.co/csmV9cS3wU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129642657106526469",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129642634083971072"
+          },
+          {
+            "media_key": "3_2129642647187066880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 32729,
+          "like_count": 206,
+          "quote_count": 19,
+          "reply_count": 60,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "网易第五人格一直都在想方设法针对我，前两天刚创的号今天就全部十年了，我TM都还没开始炸房呢，就提前把我封了\n\n最近两个多月我至少有300个第五人格账号被封十年\n\n接下来我会慢慢排查第五人格识别我的具体原因\n\n目前能确定，我部分设备被识别了，水友炸房都没封，就逮着我封 #第五人格 #IdentityV https://t.co/csmV9cS3wU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2129929123191730283",
+        "name": "露娜-Wiggin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1895,
+          "following_count": 2498,
+          "like_count": 207140,
+          "listed_count": 7,
+          "media_count": 1428,
+          "tweet_count": 15336
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-14T15:30:05.000Z",
+        "description": "放血有瘾的所有视频素材以及直播回放都无需问我，全部授权，随便拿去用。不管是投自制还是转载都无所谓。大家也多去玩演员，打团，炸房，联合监管单佛，多念角色黑称等等，就是对我最大的支持了\nYouTube:https://t.co/ZoM3nDBspS\n直播间:https://t.co/AnKptDszCk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCwV5p…",
+                "end": 122,
+                "expanded_url": "https://www.youtube.com/channel/UCwV5pyK7Vlv3WZjbHbS6HjA",
+                "start": 99,
+                "url": "https://t.co/ZoM3nDBspS"
+              },
+              {
+                "display_url": "twitch.tv/fangxueyouyin",
+                "end": 150,
+                "expanded_url": "https://www.twitch.tv/fangxueyouyin",
+                "start": 127,
+                "url": "https://t.co/AnKptDszCk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitch.tv/fangxueyouyin",
+                "end": 23,
+                "expanded_url": "https://www.twitch.tv/fangxueyouyin",
+                "start": 0,
+                "url": "https://t.co/AnKptDszCk"
+              }
+            ]
+          }
+        },
+        "id": "2011460761315598337",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129642657106526469",
+        "name": "放血有瘾",
+        "pinned_tweet_id": "2114244919397339453",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2011460761315598337/1771414543",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011463233920745472/TulTv-Xz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 832,
+          "following_count": 11,
+          "like_count": 20,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 30
+        },
+        "url": "https://t.co/AnKptDszCk",
+        "username": "fxyy666",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

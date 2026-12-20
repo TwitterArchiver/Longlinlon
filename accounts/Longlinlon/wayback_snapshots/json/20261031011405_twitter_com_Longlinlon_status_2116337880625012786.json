@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596416860752207872",
+    "conversation_id": "2116337880625012786",
+    "created_at": "2026-10-31T01:14:05.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T02:14:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116337880625012786"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mzd1966/status…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/mzd1966/status/1828750688635285919",
+          "start": 11,
+          "url": "https://t.co/JK2RAmHrD5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116337880625012786",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1828750688635285919",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "现在看来说的还真没错 https://t.co/JK2RAmHrD5"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596416860752207872",
+        "conversation_id": "2116337880625012786",
+        "created_at": "2026-10-31T01:14:05.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T02:14:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116337880625012786"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mzd1966/status…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/mzd1966/status/1828750688635285919",
+              "start": 11,
+              "url": "https://t.co/JK2RAmHrD5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116337880625012786",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1828750688635285919",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "现在看来说的还真没错 https://t.co/JK2RAmHrD5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1775505096081825792",
+        "conversation_id": "1828722252684333306",
+        "created_at": "2024-08-28T11:05:15.000Z",
+        "display_text_range": [
+          12,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2024-08-28T12:05:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1828750688635285919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1596416860752207872",
+              "start": 0,
+              "username": "Longlinlon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1828750688635285919",
+        "in_reply_to_user_id": "1596416860752207872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5180,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1828739112117145902",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Longlinlon 流氓无产者，正经无产阶级要离远点防止传染"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T08:13:47.000Z",
+        "description": "🖤 🩶 🤍 💜 🏳️‍⚧️ 💛 🤍 💜 🖤",
+        "id": "1596416860752207872",
+        "is_identity_verified": false,
+        "location": "圣心医院",
+        "most_recent_tweet_id": "2116337880625012786",
+        "name": "loud爱偷冠军-Wiggin",
+        "pinned_tweet_id": "1975672999295807999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596416860752207872/1763447837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975967239565418496/EWbVkZ-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1895,
+          "following_count": 2480,
+          "like_count": 205331,
+          "listed_count": 7,
+          "media_count": 1416,
+          "tweet_count": 15110
+        },
+        "url": "",
+        "username": "Longlinlon",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-04-03T12:46:27.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xjpnmsl.com",
+                "end": 23,
+                "expanded_url": "http://xjpnmsl.com",
+                "start": 0,
+                "url": "https://t.co/dk81tYIxj9"
+              }
+            ]
+          }
+        },
+        "id": "1775505096081825792",
+        "is_identity_verified": false,
+        "location": "利伯塔利亚",
+        "most_recent_tweet_id": "2049890264576385125",
+        "name": "史达林",
+        "pinned_tweet_id": "2045798360695902278",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775505096081825792/1777453383",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049530771267014656/y1E-eRC-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1785,
+          "following_count": 994,
+          "like_count": 10358,
+          "listed_count": 6,
+          "media_count": 429,
+          "tweet_count": 8661
+        },
+        "url": "https://t.co/dk81tYIxj9",
+        "username": "mzd1966",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
